@@ -1,0 +1,87 @@
+[29-07-25 00:11:41] 🔁 Fila atualizada: corretor 2 (Inêz Eva) movido para o final no conjunto 1. Próximo da fila: Carlos Castro
+[29-07-25 00:15:43] 📨 Lead #348 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 00:25:09] 📨 Lead #349 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 00:47:36] 📨 Lead #350 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 01:05:40] 📨 Lead #351 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 01:05:40] 📨 Lead #352 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 01:05:40] 📨 Lead #353 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 01:05:40] 📨 Lead #355 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 01:05:40] 📨 Lead #354 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 01:05:40] 📨 Lead #356 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 01:05:40] 📨 Lead #357 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 01:05:41] 📨 Lead #358 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 11:30:01] Lead Manual - Envio de menagem ZAPI no envio: Array
+(
+    [zaapId] => 3E4EB66F472A90F32E2C7E33C89E9967
+    [messageId] => 3EB0981E34A1EED8F59077
+    [id] => 3EB0981E34A1EED8F59077
+)
+
+[29-07-25 11:30:01] ✔️ Lead #13 marcado como ENVIADO com message_id=3EB0981E34A1EED8F59077
+[29-07-25 11:30:01] 🔁 Fila atualizada: corretor 7 (Sara Souza) movido para o final no conjunto 5. Próximo da fila: Rodrigo Santos
+[29-07-25 11:30:21] Lead Manual - Envio de menagem ZAPI no envio: Array
+(
+    [zaapId] => 3E4EB67B2FB8407AD535BAA4E3E6687E
+    [messageId] => 3EB071D9D0F78E060FF02D
+    [id] => 3EB071D9D0F78E060FF02D
+)
+
+[29-07-25 11:30:21] ✔️ Lead #14 marcado como ENVIADO com message_id=3EB071D9D0F78E060FF02D
+[29-07-25 11:30:21] 🔁 Fila atualizada: corretor 8 (Suelem Miranda) movido para o final no conjunto 5. Próximo da fila: Rodrigo Santos
+[29-07-25 12:39:12] 📨 Lead #359 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 14:13:58] 📨 Lead #360 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 16:18:25] 📨 Lead #361 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 18:32:37] 📨 Lead #362 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[30-07-25 02:04:20] 📨 Lead #363 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[30-07-25 07:20:43] 📨 Lead #364 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[30-07-25 12:39:15] 🔁 Fila atualizada: corretor 1 (Carlos Castro) movido para o final no conjunto 1. Próximo da fila: Adilson de Souza
+[30-07-25 12:39:16] 🔁 Fila atualizada: corretor 1 (Carlos Castro) movido para o final no conjunto 1. Próximo da fila: Adilson de Souza
+[30-07-25 12:39:16] 📨 Lead #365 enviado com sucesso via WhatsApp | Empresa: [2] Louback Imóveis 
+[30-07-25 14:57:35] 📨 Lead #366 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[30-07-25 16:37:24] 📨 Lead #367 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[30-07-25 20:02:26] 📨 Lead #368 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[30-07-25 23:45:21] 📨 Lead #369 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[31-07-25 04:50:28] 📨 Lead #370 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[31-07-25 05:58:13] 📨 Lead #371 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[31-07-25 07:18:06] 📨 Lead #372 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[31-07-25 10:43:38] 📨 Lead #373 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[31-07-25 11:21:50] 📨 Lead #374 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[31-07-25 12:11:22] 📨 Lead #375 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[31-07-25 15:59:33] 🔁 Fila atualizada: corretor 5 (Adilson de Souza) movido para o final no conjunto 1. Próximo da fila: Inêz Eva
+[31-07-25 15:59:33] 🔁 Fila atualizada: corretor 5 (Adilson de Souza) movido para o final no conjunto 1. Próximo da fila: Inêz Eva
+[31-07-25 15:59:33] 📨 Lead #376 enviado com sucesso via WhatsApp | Empresa: [2] Louback Imóveis 
+[31-07-25 18:53:32] 📨 Lead #377 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[31-07-25 20:56:04] 🔁 Fila atualizada: corretor 1 (Carlos Castro) movido para o final no conjunto 11. Próximo da fila: Rodrigo Santos
+[31-07-25 20:56:04] 🔁 Fila atualizada: corretor 1 (Carlos Castro) movido para o final no conjunto 11. Próximo da fila: Rodrigo Santos
+[31-07-25 20:56:04] 📨 Lead #378 enviado com sucesso via WhatsApp | Empresa: [2] Louback Imóveis 
+[31-07-25 21:39:29] 🔁 Fila atualizada: corretor 1 (Carlos Castro) movido para o final no conjunto 11. Próximo da fila: Rodrigo Santos
+[31-07-25 21:39:29] 🔁 Fila atualizada: corretor 1 (Carlos Castro) movido para o final no conjunto 11. Próximo da fila: Rodrigo Santos
+[31-07-25 21:39:29] 📨 Lead #379 enviado com sucesso via WhatsApp | Empresa: [2] Louback Imóveis 
+[31-07-25 21:43:48] Lead Manual - Envio de menagem ZAPI no envio: Array
+(
+    [zaapId] => 3E509E82FDB2E0F7A398EE6159CC825A
+    [messageId] => 3EB03E98F3E9FC7D606533
+    [id] => 3EB03E98F3E9FC7D606533
+)
+
+[31-07-25 21:43:48] ✔️ Lead #379 marcado como ENVIADO com message_id=3EB03E98F3E9FC7D606533
+[31-07-25 21:43:48] 🔁 Fila atualizada: corretor 2 (Inêz Eva) movido para o final no conjunto 11. Próximo da fila: Rodrigo Santos
+[31-07-25 21:43:51] Lead Manual - Envio de menagem ZAPI no envio: Array
+(
+    [zaapId] => 3E509E84437950E4AF998A91D523BEA3
+    [messageId] => 3EB0388F303C367E794E3B
+    [id] => 3EB0388F303C367E794E3B
+)
+
+[31-07-25 21:43:51] ✔️ Lead #334 marcado como ENVIADO com message_id=3EB0388F303C367E794E3B
+[31-07-25 21:43:51] 🔁 Fila atualizada: corretor 5 (Adilson de Souza) movido para o final no conjunto 11. Próximo da fila: Rodrigo Santos
+[31-07-25 21:43:53] Lead Manual - Envio de menagem ZAPI no envio: Array
+(
+    [zaapId] => 3E509E85E67AF0A5F517B246C9BF45DC
+    [messageId] => 3EB092306ADB6F31092296
+    [id] => 3EB092306ADB6F31092296
+)
+
+[31-07-25 21:43:53] ✔️ Lead #378 marcado como ENVIADO com message_id=3EB092306ADB6F31092296
+[31-07-25 21:43:53] 🔁 Fila atualizada: corretor 4 (Rodrigo Santos) movido para o final no conjunto 11. Próximo da fila: Sara Souza
+[31-07-25 22:30:57] 📨 Lead #380 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 

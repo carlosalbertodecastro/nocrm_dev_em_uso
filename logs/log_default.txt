@@ -1,0 +1,311 @@
+[28-07-25 23:54:30] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Ingrid Alves
+*Telefone:* +5533987190096
+*Anúncio:* BH 25 -55 Direcionado
+*Conjunto:* BH 25 -55 Direcionado
+[28-07-25 23:54:30] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Ingrid Alves\n*Telefone:* +5533987190096\n*An\u00fancio:* BH 25 -55 Direcionado\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[28-07-25 23:54:30] 📥 Resposta com opções: {"zaapId":"3E4E5545FB3B6040550EC2A91131D581","messageId":"3EB0949399BDBEE951D6F3","id":"3EB0949399BDBEE951D6F3"}
+[29-07-25 00:11:41] 📤 [enviar_mensagem_com_opcoes] Número: 5531989432440 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Marcelo Couto Gomes
+*Telefone:* +5531991019074
+*Anúncio:* [AD] (VIDEO) -  HydePark CIA ADVANTEGE
+*Conjunto:* Investidores Alphaville
+[29-07-25 00:11:41] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"5531989432440","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Marcelo Couto Gomes\n*Telefone:* +5531991019074\n*An\u00fancio:* [AD] (VIDEO) -  HydePark CIA ADVANTEGE\n*Conjunto:* Investidores Alphaville","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[29-07-25 00:11:41] 📥 Resposta com opções: {"zaapId":"3E4E57AC6C233024339596E9CFA888A1","messageId":"3EB0394D5637F4C74086AF","id":"3EB0394D5637F4C74086AF"}
+[29-07-25 00:15:43] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Dave Brisco
+*Telefone:* +5531991006008
+*Anúncio:* BH 25 -55 Direcionado
+*Conjunto:* BH 25 -55 Direcionado
+[29-07-25 00:15:43] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Dave Brisco\n*Telefone:* +5531991006008\n*An\u00fancio:* BH 25 -55 Direcionado\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[29-07-25 00:15:43] 📥 Resposta com opções: {"zaapId":"3E4E583C6DFB704E72E44EF0FE999EE7","messageId":"3EB0D226B6273AC3581DEA","id":"3EB0D226B6273AC3581DEA"}
+[29-07-25 00:25:09] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Vania Sá
+*Telefone:* 31985380007
+*Anúncio:* BH 25 -55 Direcionado
+*Conjunto:* BH 25 -55 Direcionado
+[29-07-25 00:25:09] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Vania S\u00e1\n*Telefone:* 31985380007\n*An\u00fancio:* BH 25 -55 Direcionado\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[29-07-25 00:25:09] 📥 Resposta com opções: {"zaapId":"3E4E598DA1AEA0B9287BA24C998A5D8D","messageId":"3EB03EA6C1CC49CB731AF2","id":"3EB03EA6C1CC49CB731AF2"}
+[29-07-25 00:47:36] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Ana Paula Jácome
+*Telefone:* +5531993726459
+*E-mail:* anapaulagjacome@hotmail.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[29-07-25 00:47:36] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Ana Paula J\u00e1come\n*Telefone:* +5531993726459\n*E-mail:* anapaulagjacome@hotmail.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[29-07-25 00:47:36] 📥 Resposta com opções: {"zaapId":"3E4E5CB0A26090E391C36ABB03CD7194","messageId":"3EB09E3E679DE496DCE893","id":"3EB09E3E679DE496DCE893"}
+[29-07-25 01:05:40] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Debora Xavier
+*Telefone:* +553185659851
+*E-mail:* deboraaparecidaxavier@gmail.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[29-07-25 01:05:40] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Debora Xavier\n*Telefone:* +553185659851\n*E-mail:* deboraaparecidaxavier@gmail.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[29-07-25 01:05:40] 📥 Resposta com opções: {"zaapId":"3E4E5F36AB34306F92DF7A71125B9295","messageId":"3EB0F709EA71AD460C3B19","id":"3EB0F709EA71AD460C3B19"}
+[29-07-25 01:05:40] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Elísa Cámpos | Advogada
+*Telefone:* +5531994770864
+*E-mail:* elisavcb@hotmail.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[29-07-25 01:05:40] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* El\u00edsa C\u00e1mpos | Advogada\n*Telefone:* +5531994770864\n*E-mail:* elisavcb@hotmail.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[29-07-25 01:05:40] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* ANE  ViviANE
+*Telefone:* +5531999133797
+*E-mail:* vivyprincessa@hotmail.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[29-07-25 01:05:40] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* ANE  ViviANE\n*Telefone:* +5531999133797\n*E-mail:* vivyprincessa@hotmail.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[29-07-25 01:05:40] 📥 Resposta com opções: {"zaapId":"3E4E5F36B6CCF0A9112E32D0F80D0C99","messageId":"3EB0D225A5254CC82190EB","id":"3EB0D225A5254CC82190EB"}
+[29-07-25 01:05:40] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Alessandra Ribeiro
+*Telefone:* +5531999107347
+*E-mail:* maizealessandra23@icloud.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[29-07-25 01:05:40] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Alessandra Ribeiro\n*Telefone:* +5531999107347\n*E-mail:* maizealessandra23@icloud.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[29-07-25 01:05:40] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Rayanne Florência
+*Telefone:* 31991287166
+*E-mail:* rayanneflorencia@icloud.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[29-07-25 01:05:40] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Rayanne Flor\u00eancia\n*Telefone:* 31991287166\n*E-mail:* rayanneflorencia@icloud.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[29-07-25 01:05:40] 📥 Resposta com opções: {"zaapId":"3E4E5F36BA9D8067BF62FE61091CF04D","messageId":"3EB0D7A77553BBE6533842","id":"3EB0D7A77553BBE6533842"}
+[29-07-25 01:05:40] 📥 Resposta com opções: {"zaapId":"3E4E5F36BF31603BBD650608F3B29B45","messageId":"3EB0C0EB018AB3C7536265","id":"3EB0C0EB018AB3C7536265"}
+[29-07-25 01:05:40] 📥 Resposta com opções: {"zaapId":"3E4E5F36E07500348715BE3BA2488FC9","messageId":"3EB0CE35000FC63BE10A40","id":"3EB0CE35000FC63BE10A40"}
+[29-07-25 01:05:40] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Clarissa Freitas
+*Telefone:* +551170664023
+*E-mail:* contatofoxmedia@gmail.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[29-07-25 01:05:40] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Clarissa Freitas\n*Telefone:* +551170664023\n*E-mail:* contatofoxmedia@gmail.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[29-07-25 01:05:40] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Juber Cafiero
+*Telefone:* +5532984175126
+*E-mail:* cafierojuber@gmail.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[29-07-25 01:05:40] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Juber Cafiero\n*Telefone:* +5532984175126\n*E-mail:* cafierojuber@gmail.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[29-07-25 01:05:40] 📥 Resposta com opções: {"zaapId":"3E4E5F371567B07C6F2C120F89D1D349","messageId":"3EB044E17C0486BA512416","id":"3EB044E17C0486BA512416"}
+[29-07-25 01:05:40] 📥 Resposta com opções: {"zaapId":"3E4E5F3717D8B0EF1D6F4EF0FE999EE7","messageId":"3EB03C736C6F520946A7D7","id":"3EB03C736C6F520946A7D7"}
+[29-07-25 01:05:41] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Cíntia Tostes | Coach
+*Telefone:* +5531987672040
+*E-mail:* cintiatostes@yahoo.com.br
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[29-07-25 01:05:41] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* C\u00edntia Tostes | Coach\n*Telefone:* +5531987672040\n*E-mail:* cintiatostes@yahoo.com.br\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[29-07-25 01:05:41] 📥 Resposta com opções: {"zaapId":"3E4E5F372964E0398050120F89D1D349","messageId":"3EB0DC018FEEF143D12F46","id":"3EB0DC018FEEF143D12F46"}
+[29-07-25 11:30:01] 📤 [enviar_mensagem_com_opcoes] Número: 5531999341753 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Nathália Lorrany
+*Telefone:* +5531995916959
+*Anúncio:* [ADSET] (IMG) - Terramaris Vespasiano IMG
+*Conjunto:* Teste — Terramaris Vespasiano
+[29-07-25 11:30:01] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"5531999341753","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Nath\u00e1lia Lorrany\n*Telefone:* +5531995916959\n*An\u00fancio:* [ADSET] (IMG) - Terramaris Vespasiano IMG\n*Conjunto:* Teste \u2014 Terramaris Vespasiano","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[29-07-25 11:30:01] 📥 Resposta com opções: {"zaapId":"3E4EB66F472A90F32E2C7E33C89E9967","messageId":"3EB0981E34A1EED8F59077","id":"3EB0981E34A1EED8F59077"}
+[29-07-25 11:30:21] 📤 [enviar_mensagem_com_opcoes] Número: 553182206936 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Alan Najara
+*Telefone:* +5531997104638
+*Anúncio:* [ADSET] (IMG) - Terramaris Vespasiano IMG
+*Conjunto:* Teste — Terramaris Vespasiano
+[29-07-25 11:30:21] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553182206936","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Alan Najara\n*Telefone:* +5531997104638\n*An\u00fancio:* [ADSET] (IMG) - Terramaris Vespasiano IMG\n*Conjunto:* Teste \u2014 Terramaris Vespasiano","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[29-07-25 11:30:21] 📥 Resposta com opções: {"zaapId":"3E4EB67B2FB8407AD535BAA4E3E6687E","messageId":"3EB071D9D0F78E060FF02D","id":"3EB071D9D0F78E060FF02D"}
+[29-07-25 12:39:12] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Poli moreira
+*Telefone:* +5531995817800
+*E-mail:* pmoreiradearaujo@yahoo.com.br
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[29-07-25 12:39:12] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Poli moreira\n*Telefone:* +5531995817800\n*E-mail:* pmoreiradearaujo@yahoo.com.br\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[29-07-25 12:39:12] 📥 Resposta com opções: {"zaapId":"3E4EC0198F26C0F6D9D336D91BD3E258","messageId":"3EB08DCFF717513525AF56","id":"3EB08DCFF717513525AF56"}
+[29-07-25 14:13:57] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Rafael
+*Telefone:* +5531983966437
+*E-mail:* rafaelsouzaa26@hotmail.com.br
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[29-07-25 14:13:57] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Rafael\n*Telefone:* +5531983966437\n*E-mail:* rafaelsouzaa26@hotmail.com.br\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[29-07-25 14:13:58] 📥 Resposta com opções: {"zaapId":"3E4ECD56BA68E0314C0AAE1F7D2BAB22","messageId":"3EB07CCF01644538080A91","id":"3EB07CCF01644538080A91"}
+[29-07-25 16:18:25] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Cynara Martins
+*Telefone:* +5531971508408
+*E-mail:* cynarapm@gmail.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[29-07-25 16:18:25] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Cynara Martins\n*Telefone:* +5531971508408\n*E-mail:* cynarapm@gmail.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[29-07-25 16:18:25] 📥 Resposta com opções: {"zaapId":"3E4EDEB98BE50023A440FE257BE6EBB5","messageId":"3EB0866DA2E9D5B862EA7A","id":"3EB0866DA2E9D5B862EA7A"}
+[29-07-25 18:32:36] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Livia
+*Telefone:* +5531983050589
+*E-mail:* lm0390063@gmail.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[29-07-25 18:32:36] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Livia\n*Telefone:* +5531983050589\n*E-mail:* lm0390063@gmail.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[29-07-25 18:32:37] 📥 Resposta com opções: {"zaapId":"3E4EF17881AD7091D32FFE61091CF04D","messageId":"3EB0547258976B8CBB0C2E","id":"3EB0547258976B8CBB0C2E"}
+[30-07-25 02:04:20] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Fran Paula
+*Telefone:* +5531973433503
+*E-mail:* fran@terra.com.br
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[30-07-25 02:04:20] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Fran Paula\n*Telefone:* +5531973433503\n*E-mail:* fran@terra.com.br\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[30-07-25 02:04:20] 📥 Resposta com opções: {"zaapId":"3E4F30939EC0E0197E0F2E53FA499153","messageId":"3EB0A5F2DC46B6156FF810","id":"3EB0A5F2DC46B6156FF810"}
+[30-07-25 07:20:42] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Adriana Teixeira de freitas
+*Telefone:* (31) 9929-5157
+*E-mail:* tofadriana71@gmail.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[30-07-25 07:20:42] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Adriana Teixeira de freitas\n*Telefone:* (31) 9929-5157\n*E-mail:* tofadriana71@gmail.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[30-07-25 07:20:43] 📥 Resposta com opções: {"zaapId":"3E4F5CC5BBB7A0D48ACBCA6DEB6A55B0","messageId":"3EB023FF512CFACCEEB5EE","id":"3EB023FF512CFACCEEB5EE"}
+[30-07-25 12:39:15] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Marcelo Jr. Melo
+*Telefone:* +5531995611473
+*E-mail:* marcelojuniorcl2012@gmail.com
+*Anúncio:* [AD] (VIDEO) -  HydePark CIA ADVANTEGE
+*Conjunto:* Investidores Alphaville
+[30-07-25 12:39:15] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Marcelo Jr. Melo\n*Telefone:* +5531995611473\n*E-mail:* marcelojuniorcl2012@gmail.com\n*An\u00fancio:* [AD] (VIDEO) -  HydePark CIA ADVANTEGE\n*Conjunto:* Investidores Alphaville","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[30-07-25 12:39:15] 📥 Resposta com opções: {"zaapId":"3E4F89460139E01FF7F9120F89D1D349","messageId":"3EB09EA79AA78FA61E766F","id":"3EB09EA79AA78FA61E766F"}
+[30-07-25 14:57:35] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Elias Junior
+*Telefone:* +5531985417941
+*E-mail:* jkimpressoes@gmail.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[30-07-25 14:57:35] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Elias Junior\n*Telefone:* +5531985417941\n*E-mail:* jkimpressoes@gmail.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[30-07-25 14:57:35] 📥 Resposta com opções: {"zaapId":"3E4F9C98ABD07024BE934AE897810FB2","messageId":"3EB0903E9595E2ADCD5E72","id":"3EB0903E9595E2ADCD5E72"}
+[30-07-25 16:37:24] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Débora Alves
+*Telefone:* +5531991024709
+*E-mail:* debolinha2004@yahoo.com.br
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[30-07-25 16:37:24] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* D\u00e9bora Alves\n*Telefone:* +5531991024709\n*E-mail:* debolinha2004@yahoo.com.br\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[30-07-25 16:37:24] 📥 Resposta com opções: {"zaapId":"3E4FAA8AC0B3A00FDEA4AE1F7D2BAB22","messageId":"3EB07314A90CB72689EF2F","id":"3EB07314A90CB72689EF2F"}
+[30-07-25 20:02:26] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Augusto Ribeiro
+*Telefone:* +5531992220568
+*E-mail:* augustoribeiror@gmail.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[30-07-25 20:02:26] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Augusto Ribeiro\n*Telefone:* +5531992220568\n*E-mail:* augustoribeiror@gmail.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[30-07-25 20:02:26] 📥 Resposta com opções: {"zaapId":"3E4FC72F494D80A5C7FB7E33C89E9967","messageId":"3EB0BBBBA799BEA203F039","id":"3EB0BBBBA799BEA203F039"}
+[30-07-25 23:45:21] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* 𝕲𝖆𝖇𝖗𝖎𝖊𝖑
+*Telefone:* +5531986255613
+*E-mail:* dolabela_g@hotmail.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[30-07-25 23:45:21] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* \ud835\udd72\ud835\udd86\ud835\udd87\ud835\udd97\ud835\udd8e\ud835\udd8a\ud835\udd91\n*Telefone:* +5531986255613\n*E-mail:* dolabela_g@hotmail.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[30-07-25 23:45:21] 📥 Resposta com opções: {"zaapId":"3E4FE6532A8AB0112489522452C40B99","messageId":"3EB0192D42B6E6A37FFB70","id":"3EB0192D42B6E6A37FFB70"}
+[31-07-25 04:50:28] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Andre lobato
+*Telefone:* +5531999325303
+*E-mail:* andrelobato7@gmail.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[31-07-25 04:50:28] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Andre lobato\n*Telefone:* +5531999325303\n*E-mail:* andrelobato7@gmail.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[31-07-25 04:50:28] 📥 Resposta com opções: {"zaapId":"3E5010F2FDD180402739E611101705EC","messageId":"3EB021F574E5ADC72AF800","id":"3EB021F574E5ADC72AF800"}
+[31-07-25 05:58:13] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Arthur Gaffuri
+*Telefone:* +5531972621767
+*E-mail:* arthurgaffuriart@gmail.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[31-07-25 05:58:13] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Arthur Gaffuri\n*Telefone:* +5531972621767\n*E-mail:* arthurgaffuriart@gmail.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[31-07-25 05:58:13] 📥 Resposta com opções: {"zaapId":"3E501A6A334F60C3494F120F89D1D349","messageId":"3EB0E35608BACDE7DD7D5A","id":"3EB0E35608BACDE7DD7D5A"}
+[31-07-25 07:18:05] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Fabiana Rocha de Castro
+*Telefone:* +5534991856226
+*E-mail:* fabianarochacastro.adv@gmail.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[31-07-25 07:18:05] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Fabiana Rocha de Castro\n*Telefone:* +5534991856226\n*E-mail:* fabianarochacastro.adv@gmail.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[31-07-25 07:18:06] 📥 Resposta com opções: {"zaapId":"3E502592AC2D30F46B8E26AF3BC60703","messageId":"3EB0A1E52B69A8B5522A28","id":"3EB0A1E52B69A8B5522A28"}
+[31-07-25 10:43:38] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* João Felipe
+*Telefone:* +5531998922932
+*E-mail:* joaofelipealveserosa@outlook.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[31-07-25 10:43:38] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Joa\u0303o Felipe\n*Telefone:* +5531998922932\n*E-mail:* joaofelipealveserosa@outlook.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[31-07-25 10:43:38] 📥 Resposta com opções: {"zaapId":"3E50424933DD201E3DC536D91BD3E258","messageId":"3EB0323F16D34526A2EA7C","id":"3EB0323F16D34526A2EA7C"}
+[31-07-25 11:21:49] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Isabelle Narciso | Marketing Digital
+*Telefone:* +5531993001832
+*E-mail:* isabelle.lima.araujo@gmail.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[31-07-25 11:21:49] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Isabelle Narciso | Marketing Digital\n*Telefone:* +5531993001832\n*E-mail:* isabelle.lima.araujo@gmail.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[31-07-25 11:21:50] 📥 Resposta com opções: {"zaapId":"3E50479F356F403B20ADA2AE4FA70D15","messageId":"3EB0B2D2F29C9AB3A68E9F","id":"3EB0B2D2F29C9AB3A68E9F"}
+[31-07-25 12:11:22] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* André Gonçalves
+*Telefone:* +5537999186786
+*E-mail:* andregduarte@outlook.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[31-07-25 12:11:22] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Andr\u00e9 Gon\u00e7alves\n*Telefone:* +5537999186786\n*E-mail:* andregduarte@outlook.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[31-07-25 12:11:22] 📥 Resposta com opções: {"zaapId":"3E504E8B019AB06747FA7A71125B9295","messageId":"3EB024AE4F6F58734DBEA5","id":"3EB024AE4F6F58734DBEA5"}
+[31-07-25 15:59:33] 📤 [enviar_mensagem_com_opcoes] Número: 553183509051 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Paulo César Rodrigues
+*Telefone:* +5531991972567
+*E-mail:* paulocesar_rf@hotmail.com
+*Anúncio:* [AD] (VIDEO) -  HydePark CIA ADVANTEGE
+*Conjunto:* Investidores Alphaville
+[31-07-25 15:59:33] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553183509051","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Paulo C\u00e9sar Rodrigues\n*Telefone:* +5531991972567\n*E-mail:* paulocesar_rf@hotmail.com\n*An\u00fancio:* [AD] (VIDEO) -  HydePark CIA ADVANTEGE\n*Conjunto:* Investidores Alphaville","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[31-07-25 15:59:33] 📥 Resposta com opções: {"zaapId":"3E506E6B928610D475C57E3F4374B32D","messageId":"3EB0139250982D033E5C39","id":"3EB0139250982D033E5C39"}
+[31-07-25 18:53:31] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Ana Cristina
+*Telefone:* +553194933379
+*E-mail:* anacristinacostasila90@gmail.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[31-07-25 18:53:31] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Ana Cristina\n*Telefone:* +553194933379\n*E-mail:* anacristinacostasila90@gmail.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[31-07-25 18:53:32] 📥 Resposta com opções: {"zaapId":"3E5086B978C480F3820F2A8253A54749","messageId":"3EB0B9191654823B053FB4","id":"3EB0B9191654823B053FB4"}
+[31-07-25 20:56:04] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Sergio Melo
+*Telefone:* +5531996062155
+*E-mail:* srmelo2012@gmail.com
+*Anúncio:* [AD] (IMG) - Chicago Varandão 5mil
+*Conjunto:* Vetor Norte 18 - 45
+[31-07-25 20:56:04] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Sergio Melo\n*Telefone:* +5531996062155\n*E-mail:* srmelo2012@gmail.com\n*An\u00fancio:* [AD] (IMG) - Chicago Varand\u00e3o 5mil\n*Conjunto:* Vetor Norte 18 - 45","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[31-07-25 20:56:04] 📥 Resposta com opções: {"zaapId":"3E5097D7E4A3B005AB4B7AE9E9CCB1B0","messageId":"3EB057E19D91E0D3B83716","id":"3EB057E19D91E0D3B83716"}
+[31-07-25 21:39:28] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Tacyanna Bellezia
+*Telefone:* +5531997014935
+*E-mail:* tacybellezia@hotmail.com
+*Anúncio:* [AD] (IMG) - Chicago Varandão 5mil
+*Conjunto:* Vetor Norte 18 - 45
+[31-07-25 21:39:28] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Tacyanna Bellezia\n*Telefone:* +5531997014935\n*E-mail:* tacybellezia@hotmail.com\n*An\u00fancio:* [AD] (IMG) - Chicago Varand\u00e3o 5mil\n*Conjunto:* Vetor Norte 18 - 45","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[31-07-25 21:39:29] 📥 Resposta com opções: {"zaapId":"3E509DE816B330184B16F25C23190262","messageId":"3EB0E5053E1DBA311F1B41","id":"3EB0E5053E1DBA311F1B41"}
+[31-07-25 21:43:48] 📤 [enviar_mensagem_com_opcoes] Número: 5531989432440 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Tacyanna Bellezia
+*Telefone:* +5531997014935
+*Anúncio:* [AD] (IMG) - Chicago Varandão 5mil
+*Conjunto:* 
+[31-07-25 21:43:48] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"5531989432440","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Tacyanna Bellezia\n*Telefone:* +5531997014935\n*An\u00fancio:* [AD] (IMG) - Chicago Varand\u00e3o 5mil\n*Conjunto:* ","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[31-07-25 21:43:48] 📥 Resposta com opções: {"zaapId":"3E509E82FDB2E0F7A398EE6159CC825A","messageId":"3EB03E98F3E9FC7D606533","id":"3EB03E98F3E9FC7D606533"}
+[31-07-25 21:43:50] 📤 [enviar_mensagem_com_opcoes] Número: 553183509051 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Lucas Saldanha
+*Telefone:* +5531993558214
+*Anúncio:* [AD] (IMG) - Chicago Varandão 5mil
+*Conjunto:* 
+[31-07-25 21:43:50] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553183509051","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Lucas Saldanha\n*Telefone:* +5531993558214\n*An\u00fancio:* [AD] (IMG) - Chicago Varand\u00e3o 5mil\n*Conjunto:* ","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[31-07-25 21:43:51] 📥 Resposta com opções: {"zaapId":"3E509E84437950E4AF998A91D523BEA3","messageId":"3EB0388F303C367E794E3B","id":"3EB0388F303C367E794E3B"}
+[31-07-25 21:43:53] 📤 [enviar_mensagem_com_opcoes] Número: 5531987373923 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Sergio Melo
+*Telefone:* +5531996062155
+*Anúncio:* [AD] (IMG) - Chicago Varandão 5mil
+*Conjunto:* 
+[31-07-25 21:43:53] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"5531987373923","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Sergio Melo\n*Telefone:* +5531996062155\n*An\u00fancio:* [AD] (IMG) - Chicago Varand\u00e3o 5mil\n*Conjunto:* ","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[31-07-25 21:43:53] 📥 Resposta com opções: {"zaapId":"3E509E85E67AF0A5F517B246C9BF45DC","messageId":"3EB092306ADB6F31092296","id":"3EB092306ADB6F31092296"}
+[31-07-25 22:30:57] 📤 [enviar_mensagem_com_opcoes] Número: 553195293737 | Msg: *📞 Novo Lead Recebido!*
+*Cliente:* Washington Tranm
+*Telefone:* 31984595906
+*E-mail:* wash.multimarcas@hotmail.com
+*Anúncio:* [AD] VIDEO Decorados 5mil
+*Conjunto:* BH 25 -55 Direcionado
+[31-07-25 22:30:57] 🌐 Requisição para Z-API: https://api.z-api.io/instances/3E3D01D0B8E320CC5E1BAE53A3A095E1/token/4BA8F6B61DF887F5BE20B536/send-option-list | Payload: {"phone":"553195293737","message":"*\ud83d\udcde Novo Lead Recebido!*\n*Cliente:* Washington Tranm\n*Telefone:* 31984595906\n*E-mail:* wash.multimarcas@hotmail.com\n*An\u00fancio:* [AD] VIDEO Decorados 5mil\n*Conjunto:* BH 25 -55 Direcionado","optionList":{"title":"Escolha uma op\u00e7\u00e3o","buttonLabel":"Abrir op\u00e7\u00f5es","options":[{"id":"whatsapp","title":"Contato via WhatsApp","description":""},{"id":"telefone","title":"Contato por Telefone","description":""},{"id":"nao-contatado","title":"N\u00e3o consegui contato","description":""},{"id":"desqualificado","title":"Lead Desqualificado","description":""}]}}
+[31-07-25 22:30:57] 📥 Resposta com opções: {"zaapId":"3E50A51929DAE003152AD64008BEDECD","messageId":"3EB0CBB6AE68D77168FE21","id":"3EB0CBB6AE68D77168FE21"}

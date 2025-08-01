@@ -1,0 +1,970 @@
+---
+{
+    "data": "2025-07-11 08:02:49",
+    "status": "sucesso",
+    "mensagem": "Lead enviado",
+    "dados_recebidos": {
+        "lead_id": "747992460980270",
+        "form_id": "1299695773996064",
+        "data_criacao": "2025-07-11T00:02:44.000Z",
+        "pagina_id": "108038728224299",
+        "nome": "Hélio Amândula",
+        "telefone": "+5531996276374",
+        "email": "helioamandula@yahoo.com.br",
+        "adset_nome": "Pampulha 8km ADVANTAGE",
+        "anuncio_nome": "AD [VIDEO 40s] - Mirante do Castelo Renda 8 a 12mil",
+        "plataforma": "ig",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "conjunto_id": "120213956977700308"
+    }
+}
+---
+{
+    "data": "2025-07-11 08:03:42",
+    "status": "sucesso",
+    "mensagem": "Lead enviado",
+    "dados_recebidos": {
+        "lead_id": "1027959799320314",
+        "form_id": "1299695773996064",
+        "data_criacao": "2025-07-11T00:03:37.000Z",
+        "pagina_id": "108038728224299",
+        "nome": "Claret Laurente Sabioni",
+        "telefone": "+5531983320101",
+        "email": "claretls@gmail.com",
+        "adset_nome": "Investidores Alphaville",
+        "anuncio_nome": "[AD] (VIDEO) -  HydePark CIA ADVANTEGE",
+        "plataforma": "ig",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "conjunto_id": "120224575143970308"
+    }
+}
+---
+{
+    "data": "2025-07-11 09:26:04",
+    "status": "sucesso",
+    "mensagem": "Lead enviado",
+    "dados_recebidos": {
+        "lead_id": "713779268129115",
+        "form_id": "1299695773996064",
+        "data_criacao": "2025-07-11T01:25:59.000Z",
+        "pagina_id": "108038728224299",
+        "nome": "Daniel Silva",
+        "telefone": "+5531971185223",
+        "email": "danielsilvasantos714@gmail.com",
+        "adset_nome": "Pampulha 8km ADVANTAGE",
+        "anuncio_nome": "AD [VIDEO 40s] - Mirante do Castelo Renda 8 a 12mil",
+        "plataforma": "ig",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "conjunto_id": "120213956977700308"
+    }
+}
+---
+{
+    "data": "2025-07-11 23:36:09",
+    "status": "sucesso",
+    "mensagem": "Lead enviado",
+    "dados_recebidos": {
+        "lead_id": "2835733463425155",
+        "form_id": "1299695773996064",
+        "data_criacao": "2025-07-11T15:36:02.000Z",
+        "pagina_id": "108038728224299",
+        "nome": "Luiz Carlos Pujoni Pujoni",
+        "telefone": "+553191102567",
+        "email": "luiz-pujoni@hotmail.com",
+        "adset_nome": "Terramaris Vespasiano",
+        "anuncio_nome": "[ADSET] (IMG) - Terramaris Vespasiano 249mil",
+        "plataforma": "fb",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "conjunto_id": "120219824720770308"
+    }
+}
+---
+{
+    "data": "2025-07-12 01:40:28",
+    "status": "sucesso",
+    "mensagem": "Lead enviado manualmente",
+    "dados_recebidos": {
+        "id": "98",
+        "nome_cliente": "Luiz Carlos Pujoni Pujoni",
+        "telefone_cliente": "+553191102567",
+        "email_cliente": "luiz-pujoni@hotmail.com",
+        "data_recebido": "2025-07-11 23:36:02",
+        "conjunto_id": "6",
+        "campanha_id": "1",
+        "corretor_id": "6",
+        "status_envio": "pendente",
+        "whatsapp_status": null,
+        "created_at": "2025-07-11 15:36:09",
+        "updated_at": "2025-07-11 15:36:09",
+        "lead_id": "2835733463425155",
+        "form_id": "1299695773996064",
+        "pagina_id": "108038728224299",
+        "adset_nome": null,
+        "anuncio_nome": "[ADSET] (IMG) - Terramaris Vespasiano 249mil",
+        "plataforma": "fb",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "whatsapp_enviado": "0",
+        "enviado_whatsapp": "0",
+        "resposta_contato": null,
+        "data_contato": null,
+        "message_id_enviado": null
+    }
+}
+---
+{
+    "data": "2025-07-12 04:43:26",
+    "status": "sucesso",
+    "mensagem": "Lead enviado manualmente",
+    "dados_recebidos": {
+        "id": "97",
+        "nome_cliente": "Daniel Silva",
+        "telefone_cliente": "+5531971185223",
+        "email_cliente": "danielsilvasantos714@gmail.com",
+        "data_recebido": "2025-07-11 09:25:59",
+        "conjunto_id": "4",
+        "campanha_id": "1",
+        "corretor_id": "4",
+        "status": "0",
+        "status_envio": "pendente",
+        "whatsapp_status": null,
+        "created_at": "2025-07-11 01:26:04",
+        "updated_at": "2025-07-11 01:37:37",
+        "lead_id": "713779268129115",
+        "form_id": "1299695773996064",
+        "pagina_id": "108038728224299",
+        "adset_nome": null,
+        "anuncio_nome": "AD [VIDEO 40s] - Mirante do Castelo Renda 8 a 12mil",
+        "plataforma": "ig",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "whatsapp_enviado": "0",
+        "enviado_whatsapp": "1",
+        "resposta_contato": null,
+        "data_contato": null,
+        "message_id_enviado": null
+    }
+}
+---
+{
+    "data": "2025-07-12 11:33:56",
+    "status": "erro",
+    "mensagem": "Campo obrigatório ausente: nome",
+    "dados_recebidos": {
+        "nome_cliente": "Fernanda Fernandes",
+        "telefone_cliente": "+5531933897625",
+        "email_cliente": "fernanda.fernandes@teste.com",
+        "conjunto_id": "10",
+        "adset_nome": "Simular Lead",
+        "anuncio_nome": "Anúncio Teste",
+        "plataforma": "fb",
+        "lead_id": "999999999999999",
+        "form_id": "form_simulador",
+        "pagina_id": "pagina_simulador"
+    }
+}
+---
+{
+    "data": "2025-07-12 11:36:24",
+    "status": "erro",
+    "mensagem": "Campo obrigatório ausente: nome",
+    "dados_recebidos": {
+        "nome_cliente": "Carlos Souza",
+        "telefone_cliente": "+5531961487994",
+        "email_cliente": "carlos.souza@teste.com",
+        "conjunto_id": "10",
+        "adset_nome": "Simular Lead",
+        "anuncio_nome": "Anúncio Teste",
+        "plataforma": "fb",
+        "lead_id": "999999999999999",
+        "form_id": "form_simulador",
+        "pagina_id": "pagina_simulador"
+    }
+}
+---
+{
+    "data": "2025-07-12 11:38:24",
+    "status": "erro",
+    "mensagem": "Campo obrigatório ausente: nome",
+    "dados_recebidos": {
+        "nome_cliente": "Lucas Castro",
+        "telefone_cliente": "+5531923160563",
+        "email_cliente": "lucas.castro@teste.com",
+        "conjunto_id": "10",
+        "adset_nome": "Simular Lead",
+        "anuncio_nome": "Anúncio Teste",
+        "plataforma": "fb",
+        "lead_id": "999999999999999",
+        "form_id": "form_simulador",
+        "pagina_id": "pagina_simulador"
+    }
+}
+---
+{
+    "data": "2025-07-12 11:40:56",
+    "status": "erro",
+    "mensagem": "Campo obrigatório ausente: nome",
+    "dados_recebidos": {
+        "nome_cliente": "Carlos Oliveira",
+        "telefone_cliente": "+5531917958061",
+        "email_cliente": "carlos.oliveira@teste.com",
+        "conjunto_id": "10",
+        "adset_nome": "Simular Lead",
+        "anuncio_nome": "Anúncio Teste",
+        "plataforma": "fb",
+        "lead_id": "SIMULADO_761580875",
+        "form_id": "form_simulador",
+        "pagina_id": "pagina_simulador"
+    }
+}
+---
+{
+    "data": "2025-07-12 11:43:48",
+    "status": "erro",
+    "mensagem": "Campo obrigatório ausente: nome",
+    "dados_recebidos": {
+        "nome_cliente": "Maria Souza",
+        "telefone_cliente": "+5531961987138",
+        "email_cliente": "maria.souza@teste.com",
+        "conjunto_id": "10",
+        "adset_nome": "Simular Lead",
+        "anuncio_nome": "Anúncio Teste",
+        "plataforma": "fb",
+        "lead_id": "SIMULADO_5968231147",
+        "form_id": "form_simulador",
+        "pagina_id": "pagina_simulador"
+    }
+}
+---
+{
+    "data": "2025-07-12 22:01:10",
+    "status": "sucesso",
+    "mensagem": "Lead enviado manualmente",
+    "dados_recebidos": {
+        "id": "104",
+        "nome_cliente": "Cátia Cardilo",
+        "telefone_cliente": "+5531996029006",
+        "email_cliente": "catia.cardilo@educacao.mg.gov.br",
+        "data_recebido": "2025-07-12 20:27:09",
+        "conjunto_id": "4",
+        "campanha_id": "1",
+        "corretor_id": "4",
+        "status": "0",
+        "status_envio": "pendente",
+        "whatsapp_status": null,
+        "created_at": "2025-07-12 12:27:12",
+        "updated_at": "2025-07-12 12:27:12",
+        "lead_id": "1451323842842115",
+        "form_id": "1299695773996064",
+        "pagina_id": "108038728224299",
+        "adset_nome": null,
+        "anuncio_nome": "AD [VIDEO 40s] - Mirante do Castelo Renda 8 a 12mil",
+        "plataforma": "ig",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "whatsapp_enviado": "0",
+        "enviado_whatsapp": "0",
+        "resposta_contato": null,
+        "data_contato": null,
+        "message_id_enviado": null,
+        "zapi_message_id": null
+    }
+}
+---
+{
+    "data": "2025-07-12 22:07:54",
+    "status": "sucesso",
+    "mensagem": "Lead enviado manualmente",
+    "dados_recebidos": {
+        "id": "103",
+        "nome_cliente": "Kettlyn Vitória",
+        "telefone_cliente": "+5531984100346",
+        "email_cliente": "kettlynvitoriasfernandesr@gmail.com",
+        "data_recebido": "2025-07-12 18:57:15",
+        "conjunto_id": "4",
+        "campanha_id": "1",
+        "corretor_id": "4",
+        "status": "0",
+        "status_envio": "pendente",
+        "whatsapp_status": null,
+        "created_at": "2025-07-12 10:57:19",
+        "updated_at": "2025-07-12 10:57:19",
+        "lead_id": "1180178840791577",
+        "form_id": "1299695773996064",
+        "pagina_id": "108038728224299",
+        "adset_nome": null,
+        "anuncio_nome": "AD [VIDEO 40s] - Mirante do Castelo Renda 8 a 12mil",
+        "plataforma": "ig",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "whatsapp_enviado": "0",
+        "enviado_whatsapp": "0",
+        "resposta_contato": null,
+        "data_contato": null,
+        "message_id_enviado": null,
+        "zapi_message_id": null
+    }
+}
+---
+{
+    "data": "2025-07-12 22:18:15",
+    "status": "sucesso",
+    "mensagem": "Lead enviado manualmente",
+    "dados_recebidos": {
+        "id": "102",
+        "nome_cliente": "Rober Brier",
+        "telefone_cliente": "+5531996351902",
+        "email_cliente": "rbrierleite@gmail.com",
+        "data_recebido": "2025-07-12 17:05:40",
+        "conjunto_id": "4",
+        "campanha_id": "1",
+        "corretor_id": "4",
+        "status": "0",
+        "status_envio": "pendente",
+        "whatsapp_status": null,
+        "created_at": "2025-07-12 09:05:45",
+        "updated_at": "2025-07-12 09:05:45",
+        "lead_id": "747020407857646",
+        "form_id": "1299695773996064",
+        "pagina_id": "108038728224299",
+        "adset_nome": null,
+        "anuncio_nome": "AD [VIDEO 40s] - Mirante do Castelo Renda 8 a 12mil",
+        "plataforma": "ig",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "whatsapp_enviado": "0",
+        "enviado_whatsapp": "0",
+        "resposta_contato": null,
+        "data_contato": null,
+        "message_id_enviado": null,
+        "zapi_message_id": null
+    }
+}
+---
+{
+    "data": "2025-07-12 22:18:53",
+    "status": "sucesso",
+    "mensagem": "Lead enviado manualmente",
+    "dados_recebidos": {
+        "id": "101",
+        "nome_cliente": "Paulo Lima",
+        "telefone_cliente": "31996845708",
+        "email_cliente": "paulo.lima@teste.com",
+        "data_recebido": "2025-07-12 11:28:59",
+        "conjunto_id": "10",
+        "campanha_id": "1",
+        "corretor_id": "1",
+        "status": "0",
+        "status_envio": "pendente",
+        "whatsapp_status": null,
+        "created_at": "2025-07-12 03:28:59",
+        "updated_at": "2025-07-12 03:28:59",
+        "lead_id": "",
+        "form_id": "",
+        "pagina_id": "",
+        "adset_nome": null,
+        "anuncio_nome": "Anúncio Teste",
+        "plataforma": "",
+        "veiculo": "",
+        "campanha_nome": "",
+        "whatsapp_enviado": "0",
+        "enviado_whatsapp": "0",
+        "resposta_contato": null,
+        "data_contato": null,
+        "message_id_enviado": null,
+        "zapi_message_id": null
+    }
+}
+---
+{
+    "data": "2025-07-12 22:19:34",
+    "status": "debug",
+    "mensagem": "Resposta Z-API: {\"zaapId\":\"3E41592878F09099CB7F0AFADB3CE974\",\"messageId\":\"3EB0F0D97E4FF5BEFD6023\",\"id\":\"3EB0F0D97E4FF5BEFD6023\"}",
+    "dados_recebidos": {
+        "lead_id": "24052474764405020",
+        "form_id": "1299695773996064",
+        "data_criacao": "2025-07-12T14:19:29.000Z",
+        "pagina_id": "108038728224299",
+        "nome": "Isabella Nascimento",
+        "telefone": "+5531973524772",
+        "email": "isabela2241ramos@icloud.com",
+        "adset_nome": "Terramaris Vespasiano",
+        "anuncio_nome": "[ADSET] (IMG) - Terramaris Vespasiano 249mil",
+        "plataforma": "ig",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "conjunto_id": "120219824720770308"
+    }
+}
+---
+{
+    "data": "2025-07-12 22:21:43",
+    "status": "sucesso",
+    "mensagem": "Lead enviado manualmente",
+    "dados_recebidos": {
+        "id": "101",
+        "nome_cliente": "Paulo Lima",
+        "telefone_cliente": "31996845708",
+        "email_cliente": "paulo.lima@teste.com",
+        "data_recebido": "2025-07-12 11:28:59",
+        "conjunto_id": "10",
+        "campanha_id": "1",
+        "corretor_id": "1",
+        "status": "0",
+        "status_envio": "pendente",
+        "whatsapp_status": null,
+        "created_at": "2025-07-12 03:28:59",
+        "updated_at": "2025-07-12 03:28:59",
+        "lead_id": "",
+        "form_id": "",
+        "pagina_id": "",
+        "adset_nome": null,
+        "anuncio_nome": "Anúncio Teste",
+        "plataforma": "",
+        "veiculo": "",
+        "campanha_nome": "",
+        "whatsapp_enviado": "0",
+        "enviado_whatsapp": "0",
+        "resposta_contato": null,
+        "data_contato": null,
+        "message_id_enviado": null,
+        "zapi_message_id": null
+    }
+}
+---
+{
+    "data": "2025-07-12 22:28:16",
+    "status": "sucesso",
+    "mensagem": "Lead enviado manualmente",
+    "dados_recebidos": {
+        "id": "100",
+        "nome_cliente": "Ana Silva",
+        "telefone_cliente": "31996396745",
+        "email_cliente": "ana.silva@teste.com",
+        "data_recebido": "2025-07-12 11:27:00",
+        "conjunto_id": "10",
+        "campanha_id": "1",
+        "corretor_id": "1",
+        "status": "0",
+        "status_envio": "pendente",
+        "whatsapp_status": null,
+        "created_at": "2025-07-12 03:27:00",
+        "updated_at": "2025-07-12 03:27:00",
+        "lead_id": "",
+        "form_id": "",
+        "pagina_id": "",
+        "adset_nome": null,
+        "anuncio_nome": "Anúncio Teste",
+        "plataforma": "",
+        "veiculo": "",
+        "campanha_nome": "",
+        "whatsapp_enviado": "0",
+        "enviado_whatsapp": "0",
+        "resposta_contato": null,
+        "data_contato": null,
+        "message_id_enviado": null,
+        "zapi_message_id": null
+    }
+}
+---
+{
+    "data": "2025-07-12 22:44:45",
+    "status": "erro",
+    "mensagem": "Campo obrigatório ausente: nome",
+    "dados_recebidos": {
+        "nome_cliente": "Paulo Oliveira",
+        "telefone_cliente": "+5531953019495",
+        "email_cliente": "paulo.oliveira@teste.com",
+        "lead_id": "SIMULADO_4598009944",
+        "form_id": "form_simulador",
+        "pagina_id": "pagina_simulador",
+        "conjunto_id": "10",
+        "adset_nome": "Simular Lead",
+        "anuncio_nome": "Anúncio Teste",
+        "plataforma": "fb",
+        "veiculo": "",
+        "campanha_id": "1",
+        "campanha_nome": "Campanha Simulada",
+        "corretor_id": "6",
+        "status_envio": "pendente",
+        "whatsapp_enviado": "0",
+        "enviado_whatsapp": "0",
+        "resposta_contato": "",
+        "data_contato": "",
+        "message_id_enviado": "",
+        "created_at": "2025-07-12T14:44:45.439Z",
+        "updated_at": "2025-07-12T14:44:45.439Z",
+        "data_recebido": "2025-07-12T14:44:45.439Z"
+    }
+}
+---
+{
+    "data": "2025-07-12 23:02:17",
+    "status": "sucesso",
+    "mensagem": "Lead enviado manualmente",
+    "dados_recebidos": {
+        "id": "105",
+        "nome_cliente": "Isabella Nascimento",
+        "telefone_cliente": "+5531973524772",
+        "email_cliente": "isabela2241ramos@icloud.com",
+        "data_recebido": "2025-07-12 22:19:29",
+        "conjunto_id": "6",
+        "campanha_id": "1",
+        "corretor_id": "6",
+        "status": "0",
+        "status_envio": "pendente",
+        "whatsapp_status": null,
+        "created_at": "2025-07-12 14:19:34",
+        "updated_at": "2025-07-12 14:19:34",
+        "lead_id": "24052474764405020",
+        "form_id": "1299695773996064",
+        "pagina_id": "108038728224299",
+        "adset_nome": null,
+        "anuncio_nome": "[ADSET] (IMG) - Terramaris Vespasiano 249mil",
+        "plataforma": "ig",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "whatsapp_enviado": "0",
+        "enviado_whatsapp": "0",
+        "resposta_contato": null,
+        "data_contato": null,
+        "message_id_enviado": null,
+        "zapi_message_id": null
+    }
+}
+---
+{
+    "data": "2025-07-12 23:02:30",
+    "status": "sucesso",
+    "mensagem": "Lead enviado manualmente",
+    "dados_recebidos": {
+        "id": "105",
+        "nome_cliente": "Isabella Nascimento",
+        "telefone_cliente": "+5531973524772",
+        "email_cliente": "isabela2241ramos@icloud.com",
+        "data_recebido": "2025-07-12 22:19:29",
+        "conjunto_id": "6",
+        "campanha_id": "1",
+        "corretor_id": "6",
+        "status": "0",
+        "status_envio": "pendente",
+        "whatsapp_status": null,
+        "created_at": "2025-07-12 14:19:34",
+        "updated_at": "2025-07-12 14:19:34",
+        "lead_id": "24052474764405020",
+        "form_id": "1299695773996064",
+        "pagina_id": "108038728224299",
+        "adset_nome": null,
+        "anuncio_nome": "[ADSET] (IMG) - Terramaris Vespasiano 249mil",
+        "plataforma": "ig",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "whatsapp_enviado": "0",
+        "enviado_whatsapp": "0",
+        "resposta_contato": null,
+        "data_contato": null,
+        "message_id_enviado": null,
+        "zapi_message_id": null
+    }
+}
+---
+{
+    "data": "2025-07-12 23:06:31",
+    "status": "erro",
+    "mensagem": "Campo obrigatório ausente: nome",
+    "dados_recebidos": {
+        "nome_cliente": "João Castro",
+        "telefone_cliente": "+5531934445543",
+        "email_cliente": "joao.castro@teste.com",
+        "lead_id": "SIMULADO_967269888",
+        "form_id": "form_simulador",
+        "pagina_id": "pagina_simulador",
+        "conjunto_id": "10",
+        "adset_nome": "Simular Lead",
+        "anuncio_nome": "Anúncio Teste",
+        "plataforma": "fb",
+        "veiculo": "",
+        "campanha_id": "1",
+        "campanha_nome": "Campanha Simulada",
+        "corretor_id": "6",
+        "status_envio": "pendente",
+        "whatsapp_enviado": "0",
+        "enviado_whatsapp": "0",
+        "resposta_contato": "",
+        "data_contato": "",
+        "message_id_enviado": "",
+        "created_at": "2025-07-12T15:06:31.285Z",
+        "updated_at": "2025-07-12T15:06:31.285Z",
+        "data_recebido": "2025-07-12T15:06:31.285Z"
+    }
+}
+---
+{
+    "data": "2025-07-12 23:09:09",
+    "status": "erro",
+    "mensagem": "Campo obrigatório ausente: nome",
+    "dados_recebidos": {
+        "nome_cliente": "Ana Souza",
+        "telefone_cliente": "+5531971477141",
+        "email_cliente": "ana.souza@teste.com",
+        "lead_id": "SIMULADO_6118645710",
+        "form_id": "form_simulador",
+        "pagina_id": "pagina_simulador",
+        "conjunto_id": "10",
+        "adset_nome": "Simular Lead",
+        "anuncio_nome": "Anúncio Teste",
+        "plataforma": "fb",
+        "veiculo": "",
+        "campanha_id": "1",
+        "campanha_nome": "Campanha Simulada",
+        "corretor_id": "6",
+        "status_envio": "pendente",
+        "whatsapp_enviado": "0",
+        "enviado_whatsapp": "0",
+        "resposta_contato": "",
+        "data_contato": "",
+        "message_id_enviado": "",
+        "created_at": "2025-07-12T15:09:08.616Z",
+        "updated_at": "2025-07-12T15:09:08.616Z",
+        "data_recebido": "2025-07-12T15:09:08.616Z"
+    }
+}
+---
+{
+    "data": "2025-07-12 23:09:09",
+    "status": "erro",
+    "mensagem": "Campo obrigatório ausente: nome",
+    "dados_recebidos": {
+        "nome_cliente": "Ana Souza",
+        "telefone_cliente": "+5531971477141",
+        "email_cliente": "ana.souza@teste.com",
+        "lead_id": "SIMULADO_6118645710",
+        "form_id": "form_simulador",
+        "pagina_id": "pagina_simulador",
+        "conjunto_id": "10",
+        "adset_nome": "Simular Lead",
+        "anuncio_nome": "Anúncio Teste",
+        "plataforma": "fb",
+        "veiculo": "",
+        "campanha_id": "1",
+        "campanha_nome": "Campanha Simulada",
+        "corretor_id": "6",
+        "status_envio": "pendente",
+        "whatsapp_enviado": "0",
+        "enviado_whatsapp": "0",
+        "resposta_contato": "",
+        "data_contato": "",
+        "message_id_enviado": "",
+        "created_at": "2025-07-12T15:09:08.721Z",
+        "updated_at": "2025-07-12T15:09:08.721Z",
+        "data_recebido": "2025-07-12T15:09:08.721Z"
+    }
+}
+---
+{
+    "data": "2025-07-12 23:20:52",
+    "status": "debug",
+    "mensagem": "Resposta Z-API: {\"zaapId\":\"3E4161B8F4E130724A9E0AFADB3CE974\",\"messageId\":\"3EB074FC0D3709347F9F06\",\"id\":\"3EB074FC0D3709347F9F06\"}",
+    "dados_recebidos": {
+        "nome": "Lucas Silva",
+        "telefone": "+5531914269484",
+        "email": "lucas.silva@teste.com",
+        "anuncio_nome": "Anúncio Teste",
+        "lead_id": "SIMULADO_4097922397",
+        "form_id": "form_simulador",
+        "pagina_id": "pagina_simulador",
+        "conjunto_id": "10",
+        "adset_nome": "Simular Lead",
+        "plataforma": "fb",
+        "veiculo": "",
+        "campanha_id": "1",
+        "campanha_nome": "Campanha Simulada",
+        "corretor_id": "6",
+        "status_envio": "pendente",
+        "whatsapp_enviado": "0",
+        "enviado_whatsapp": "0",
+        "resposta_contato": "",
+        "data_contato": "",
+        "message_id_enviado": "",
+        "created_at": "2025-07-12T15:20:51.775Z",
+        "updated_at": "2025-07-12T15:20:51.775Z",
+        "data_recebido": "2025-07-12T15:20:51.775Z"
+    }
+}
+---
+{
+    "data": "2025-07-12 23:28:51",
+    "status": "debug",
+    "mensagem": "Resposta Z-API: {\"zaapId\":\"3E4162D6259B905FE3495ECF01617823\",\"messageId\":\"3EB03D4E4C6E058BCEB8E6\",\"id\":\"3EB03D4E4C6E058BCEB8E6\"}",
+    "dados_recebidos": {
+        "lead_id": "2083450655517959",
+        "form_id": "1299695773996064",
+        "data_criacao": "2025-07-12T15:28:46.000Z",
+        "pagina_id": "108038728224299",
+        "nome": "Suziane Reis Assunção",
+        "telefone": "+5531982601344",
+        "email": "suziholanda467@gmail.com",
+        "adset_nome": "Terramaris Vespasiano",
+        "anuncio_nome": "[ADSET] (IMG) - Terramaris Vespasiano 249mil",
+        "plataforma": "ig",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "conjunto_id": "120219824720770308"
+    }
+}
+---
+{
+    "data": "2025-07-12 23:29:49",
+    "status": "debug",
+    "mensagem": "Resposta Z-API: {\"zaapId\":\"3E4162F8B9D770F344A09E1687D30DF2\",\"messageId\":\"3EB0668543909145510FED\",\"id\":\"3EB0668543909145510FED\"}",
+    "dados_recebidos": {
+        "lead_id": "764782292787724",
+        "form_id": "1299695773996064",
+        "data_criacao": "2025-07-12T15:29:44.000Z",
+        "pagina_id": "108038728224299",
+        "nome": "João Pedro Ferreira",
+        "telefone": "+5531982607153",
+        "email": "jppepeu03@gmail.com",
+        "adset_nome": "Terramaris Vespasiano",
+        "anuncio_nome": "[ADSET] (IMG) - Terramaris Vespasiano 249mil",
+        "plataforma": "ig",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "conjunto_id": "120219824720770308"
+    }
+}
+---
+{
+    "data": "2025-07-12 23:32:27",
+    "status": "sucesso",
+    "mensagem": "Lead enviado manualmente",
+    "dados_recebidos": {
+        "id": "108",
+        "nome_cliente": "João Pedro Ferreira",
+        "telefone_cliente": "+5531982607153",
+        "email_cliente": "jppepeu03@gmail.com",
+        "data_recebido": "2025-07-12 23:29:44",
+        "conjunto_id": "6",
+        "campanha_id": "1",
+        "corretor_id": "6",
+        "status": "0",
+        "status_envio": "pendente",
+        "whatsapp_status": null,
+        "created_at": "2025-07-12 15:29:49",
+        "updated_at": "2025-07-12 15:29:49",
+        "lead_id": "764782292787724",
+        "form_id": "1299695773996064",
+        "pagina_id": "108038728224299",
+        "adset_nome": null,
+        "anuncio_nome": "[ADSET] (IMG) - Terramaris Vespasiano 249mil",
+        "plataforma": "ig",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "whatsapp_enviado": "0",
+        "enviado_whatsapp": "0",
+        "resposta_contato": null,
+        "data_contato": null,
+        "message_id_enviado": null,
+        "zapi_message_id": null
+    }
+}
+---
+{
+    "data": "2025-07-12 23:44:15",
+    "status": "sucesso",
+    "mensagem": "Lead enviado manualmente",
+    "dados_recebidos": {
+        "id": "106",
+        "nome_cliente": "Lucas Silva",
+        "telefone_cliente": "+5531914269484",
+        "email_cliente": "lucas.silva@teste.com",
+        "data_recebido": "2025-07-12 23:20:52",
+        "conjunto_id": "10",
+        "campanha_id": "1",
+        "corretor_id": "1",
+        "status": "0",
+        "status_envio": "pendente",
+        "whatsapp_status": null,
+        "created_at": "2025-07-12 15:20:52",
+        "updated_at": "2025-07-12 15:20:52",
+        "lead_id": "SIMULADO_4097922397",
+        "form_id": "form_simulador",
+        "pagina_id": "pagina_simulador",
+        "adset_nome": null,
+        "anuncio_nome": "Anúncio Teste",
+        "plataforma": "fb",
+        "veiculo": "",
+        "campanha_nome": "Campanha Simulada",
+        "whatsapp_enviado": "0",
+        "enviado_whatsapp": "0",
+        "resposta_contato": null,
+        "data_contato": null,
+        "message_id_enviado": null,
+        "zapi_message_id": null
+    }
+}
+---
+{
+    "data": "2025-07-13 01:12:52",
+    "status": "debug",
+    "mensagem": "Resposta Z-API: {\"zaapId\":\"3E41715DFFB6506E7F7F8EB62C6161D6\",\"messageId\":\"3EB090FE1A32F054F6C665\",\"id\":\"3EB090FE1A32F054F6C665\"}",
+    "dados_recebidos": {
+        "lead_id": "1041677478033718",
+        "form_id": "1299695773996064",
+        "data_criacao": "2025-07-12T17:12:44.000Z",
+        "pagina_id": "108038728224299",
+        "nome": "Tadeu Camargos",
+        "telefone": "+553196325073",
+        "email": "tadeucoelho10@gmail.com",
+        "adset_nome": "Contagem Direcionado 20 - 60 [Cópia de Aberto 18-55]",
+        "anuncio_nome": "AD [VIDEO 33s] -Inspire 3mil + Parcelas de 825 Renda `apartir de 6mil- AZUL",
+        "plataforma": "fb",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "conjunto_id": "120213392760550308"
+    }
+}
+---
+{
+    "data": "2025-07-13 02:07:41",
+    "status": "debug",
+    "mensagem": "Resposta Z-API: {\"zaapId\":\"3E417906E09350995CC6BAB2065140C1\",\"messageId\":\"3EB017084163ACF6AC42B1\",\"id\":\"3EB017084163ACF6AC42B1\"}",
+    "dados_recebidos": {
+        "lead_id": "1756020585043823",
+        "form_id": "1299695773996064",
+        "data_criacao": "2025-07-12T18:07:37.000Z",
+        "pagina_id": "108038728224299",
+        "nome": "Ademir Meireles Barroso",
+        "telefone": "+351968523054",
+        "email": "meirelesademir@gmail.com",
+        "adset_nome": "Contagem Direcionado 20 - 60 [Cópia de Aberto 18-55]",
+        "anuncio_nome": "AD [VIDEO 33s] -Inspire 3mil + Parcelas de 825 Renda `apartir de 6mil- AZUL",
+        "plataforma": "ig",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "conjunto_id": "120213392760550308"
+    }
+}
+---
+{
+    "data": "2025-07-13 02:54:39",
+    "status": "sucesso",
+    "mensagem": "Lead enviado manualmente",
+    "dados_recebidos": {
+        "id": "105",
+        "nome_cliente": "Isabella Nascimento",
+        "telefone_cliente": "+5531973524772",
+        "email_cliente": "isabela2241ramos@icloud.com",
+        "data_recebido": "2025-07-12 22:19:29",
+        "conjunto_id": "6",
+        "campanha_id": "1",
+        "corretor_id": "6",
+        "status": "0",
+        "status_envio": "pendente",
+        "whatsapp_status": null,
+        "created_at": "2025-07-12 14:19:34",
+        "updated_at": "2025-07-12 14:19:34",
+        "lead_id": "24052474764405020",
+        "form_id": "1299695773996064",
+        "pagina_id": "108038728224299",
+        "adset_nome": null,
+        "anuncio_nome": "[ADSET] (IMG) - Terramaris Vespasiano 249mil",
+        "plataforma": "ig",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "whatsapp_enviado": "0",
+        "enviado_whatsapp": "0",
+        "resposta_contato": null,
+        "data_contato": null,
+        "message_id_enviado": null,
+        "zapi_message_id": null
+    }
+}
+---
+{
+    "data": "2025-07-13 05:05:33",
+    "status": "debug",
+    "mensagem": "Resposta Z-API: {\"zaapId\":\"3E4191DFDF570092F78EB209E7C789D5\",\"messageId\":\"3EB0BC7E63126C09F3D992\",\"id\":\"3EB0BC7E63126C09F3D992\"}",
+    "dados_recebidos": {
+        "lead_id": "762542086194528",
+        "form_id": "1299695773996064",
+        "data_criacao": "2025-07-12T21:05:29.000Z",
+        "pagina_id": "108038728224299",
+        "nome": "Jac Couto",
+        "telefone": "+5531975436111",
+        "email": "jacsgtpm@gmail.com",
+        "adset_nome": "Contagem Direcionado 20 - 60 [Cópia de Aberto 18-55]",
+        "anuncio_nome": "AD [VIDEO 33s] -Inspire 3mil + Parcelas de 825 Renda `apartir de 6mil- AZUL",
+        "plataforma": "ig",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "conjunto_id": "120213392760550308"
+    }
+}
+---
+{
+    "data": "2025-07-13 06:02:39",
+    "status": "debug",
+    "mensagem": "Resposta Z-API: {\"zaapId\":\"3E4199D9B17C70964BFD2AE7F60DF9BA\",\"messageId\":\"3EB015A3FD1E7305F465EE\",\"id\":\"3EB015A3FD1E7305F465EE\"}",
+    "dados_recebidos": {
+        "lead_id": "744587391294691",
+        "form_id": "1299695773996064",
+        "data_criacao": "2025-07-12T22:02:33.000Z",
+        "pagina_id": "108038728224299",
+        "nome": "Afrânio",
+        "telefone": "+5531986703558",
+        "email": "afranio_henrique@hotmail.com",
+        "adset_nome": "Pampulha 8km ADVANTAGE",
+        "anuncio_nome": "AD [VIDEO 40s] - Mirante do Castelo Renda 8 a 12mil",
+        "plataforma": "ig",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "conjunto_id": "120213956977700308"
+    }
+}
+---
+{
+    "data": "2025-07-13 09:25:36",
+    "status": "debug",
+    "mensagem": "Resposta Z-API: {\"zaapId\":\"3E41B633FAFA0081FC9D9E1687D30DF2\",\"messageId\":\"3EB004EAA71059847A4CDD\",\"id\":\"3EB004EAA71059847A4CDD\"}",
+    "dados_recebidos": {
+        "lead_id": "1460617592041364",
+        "form_id": "1299695773996064",
+        "data_criacao": "2025-07-13T01:25:32.000Z",
+        "pagina_id": "108038728224299",
+        "nome": "Elaine Barros",
+        "telefone": "+5531973441026",
+        "email": "elainegbarros81@gmail.com",
+        "adset_nome": "Terramaris Vespasiano",
+        "anuncio_nome": "[ADSET] (IMG) - Terramaris Vespasiano 249mil",
+        "plataforma": "ig",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "conjunto_id": "120219824720770308"
+    }
+}
+---
+{
+    "data": "2025-07-13 09:37:40",
+    "status": "debug",
+    "mensagem": "Resposta Z-API: {\"zaapId\":\"3E41B7E36358602E709746601F552D01\",\"messageId\":\"3EB00BEA8932B7A4E8ECA8\",\"id\":\"3EB00BEA8932B7A4E8ECA8\"}",
+    "dados_recebidos": {
+        "lead_id": "717606414225865",
+        "form_id": "1299695773996064",
+        "data_criacao": "2025-07-13T01:37:34.000Z",
+        "pagina_id": "108038728224299",
+        "nome": "André Ícaro",
+        "telefone": "+5531982414408",
+        "email": "andre.icaro@yahoo.com.br",
+        "adset_nome": "Investidores Alphaville",
+        "anuncio_nome": "[AD] (VIDEO) -  HydePark CIA ADVANTEGE",
+        "plataforma": "ig",
+        "veiculo": "",
+        "campanha_nome": "Cadastros",
+        "conjunto_id": "120224575143970308"
+    }
+}

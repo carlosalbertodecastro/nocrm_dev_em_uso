@@ -1,0 +1,537 @@
+---
+{
+    "timestamp": "2025-07-11 08:02:52",
+    "mensagem": "📩 Webhook recebido",
+    "dados": {
+        "isStatusReply": false,
+        "chatLid": "199024573436005@lid",
+        "connectedPhone": "553195293737",
+        "waitingMessage": false,
+        "isEdit": false,
+        "isGroup": false,
+        "isNewsletter": false,
+        "instanceId": "3E3D01D0B8E320CC5E1BAE53A3A095E1",
+        "messageId": "3EB05EBAB049EEA15615CD",
+        "phone": "553187373923",
+        "fromMe": true,
+        "momment": 1752192171000,
+        "status": "SENT",
+        "chatName": "Rodrigo Santos",
+        "senderPhoto": null,
+        "senderName": "Carlos Castro",
+        "photo": "https:\/\/pps.whatsapp.net\/v\/t61.24694-24\/488424949_1216256819895736_7687727721182670441_n.jpg?ccb=11-4&oh=01_Q5Aa2AHR5-GCzS9q-VX8PVFMwLUgPvLl9_NYrew4JU2Np54yyg&oe=687D5136&_nc_sid=5e03e0&_nc_cat=104",
+        "broadcast": false,
+        "participantLid": null,
+        "messageExpirationSeconds": 7776000,
+        "forwarded": false,
+        "type": "ReceivedCallback",
+        "fromApi": true,
+        "listMessage": {
+            "description": "*📞 Novo Lead Recebido!*\n*Cliente:* Hélio Amândula\n*Telefone:* +5531996276374\n*Anúncio:* AD [VIDEO 40s] - Mirante do Castelo Renda 8 a 12mil\n*Conjunto:* Pampulha 8km ADVANTAGE",
+            "footerText": null,
+            "title": null,
+            "buttonText": "Escolher opção",
+            "sections": [
+                {
+                    "title": "⚙️ Status do Atendimento",
+                    "options": [
+                        {
+                            "title": "Contato via WhatsApp",
+                            "description": "Contato via WhatsApp",
+                            "rowId": "whatsapp"
+                        },
+                        {
+                            "title": "Contato por Telefone",
+                            "description": "Contato por Telefone",
+                            "rowId": "telefone"
+                        },
+                        {
+                            "title": "Não consegui contato",
+                            "description": "Não consegui contato",
+                            "rowId": "nao-contatado"
+                        },
+                        {
+                            "title": "Lead Desqualificado",
+                            "description": "Lead Desqualificado",
+                            "rowId": "desqualificado"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}
+---
+{
+    "timestamp": "2025-07-11 08:02:52",
+    "mensagem": "ℹ️ Mensagem recebida não é uma interação do tipo option list",
+    "dados": []
+}
+---
+{
+    "timestamp": "2025-07-11 08:03:44",
+    "mensagem": "📩 Webhook recebido",
+    "dados": {
+        "isStatusReply": false,
+        "chatLid": "212283204608154@lid",
+        "connectedPhone": "553195293737",
+        "waitingMessage": false,
+        "isEdit": false,
+        "isGroup": false,
+        "isNewsletter": false,
+        "instanceId": "3E3D01D0B8E320CC5E1BAE53A3A095E1",
+        "messageId": "3EB01AFF6751310DD9C70B",
+        "phone": "553189432440",
+        "fromMe": true,
+        "momment": 1752192224000,
+        "status": "SENT",
+        "chatName": "Inez Eva",
+        "senderPhoto": null,
+        "senderName": "Carlos Castro",
+        "photo": "https:\/\/pps.whatsapp.net\/v\/t61.24694-24\/322307554_1254067798529331_4294597342560330887_n.jpg?ccb=11-4&oh=01_Q5Aa2AGG6yj3XJUkwHJ2Pn5g2xVlyFQn_nPlNcFGMj_JDCVLPw&oe=687D4E6F&_nc_sid=5e03e0&_nc_cat=105",
+        "broadcast": false,
+        "participantLid": null,
+        "messageExpirationSeconds": 0,
+        "forwarded": false,
+        "type": "ReceivedCallback",
+        "fromApi": true,
+        "listMessage": {
+            "description": "*📞 Novo Lead Recebido!*\n*Cliente:* Claret Laurente Sabioni\n*Telefone:* +5531983320101\n*Anúncio:* [AD] (VIDEO) -  HydePark CIA ADVANTEGE\n*Conjunto:* Investidores Alphaville",
+            "footerText": null,
+            "title": null,
+            "buttonText": "Escolher opção",
+            "sections": [
+                {
+                    "title": "⚙️ Status do Atendimento",
+                    "options": [
+                        {
+                            "title": "Contato via WhatsApp",
+                            "description": "Contato via WhatsApp",
+                            "rowId": "whatsapp"
+                        },
+                        {
+                            "title": "Contato por Telefone",
+                            "description": "Contato por Telefone",
+                            "rowId": "telefone"
+                        },
+                        {
+                            "title": "Não consegui contato",
+                            "description": "Não consegui contato",
+                            "rowId": "nao-contatado"
+                        },
+                        {
+                            "title": "Lead Desqualificado",
+                            "description": "Lead Desqualificado",
+                            "rowId": "desqualificado"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}
+---
+{
+    "timestamp": "2025-07-11 08:03:44",
+    "mensagem": "ℹ️ Mensagem recebida não é uma interação do tipo option list",
+    "dados": []
+}
+---
+{
+    "timestamp": "2025-07-11 08:08:19",
+    "mensagem": "📩 Webhook recebido",
+    "dados": {
+        "isStatusReply": false,
+        "chatLid": "199024573436005@lid",
+        "connectedPhone": "553195293737",
+        "waitingMessage": false,
+        "isEdit": false,
+        "isGroup": false,
+        "isNewsletter": false,
+        "instanceId": "3E3D01D0B8E320CC5E1BAE53A3A095E1",
+        "messageId": "3A4BC3738E336C8A7D94",
+        "phone": "553187373923",
+        "fromMe": true,
+        "momment": 1752192498000,
+        "status": "RECEIVED",
+        "chatName": "Rodrigo Santos",
+        "senderPhoto": null,
+        "senderName": "Carlos Castro",
+        "photo": "https:\/\/pps.whatsapp.net\/v\/t61.24694-24\/488424949_1216256819895736_7687727721182670441_n.jpg?ccb=11-4&oh=01_Q5Aa2AHR5-GCzS9q-VX8PVFMwLUgPvLl9_NYrew4JU2Np54yyg&oe=687D5136&_nc_sid=5e03e0&_nc_cat=104",
+        "broadcast": false,
+        "participantLid": null,
+        "messageExpirationSeconds": 7776000,
+        "forwarded": false,
+        "type": "ReceivedCallback",
+        "fromApi": false,
+        "text": {
+            "message": "Rodrigo"
+        }
+    }
+}
+---
+{
+    "timestamp": "2025-07-11 08:08:19",
+    "mensagem": "ℹ️ Mensagem recebida não é uma interação do tipo option list",
+    "dados": []
+}
+---
+{
+    "timestamp": "2025-07-11 08:08:21",
+    "mensagem": "📩 Webhook recebido",
+    "dados": {
+        "isStatusReply": false,
+        "chatLid": "199024573436005@lid",
+        "connectedPhone": "553195293737",
+        "waitingMessage": false,
+        "isEdit": false,
+        "isGroup": false,
+        "isNewsletter": false,
+        "instanceId": "3E3D01D0B8E320CC5E1BAE53A3A095E1",
+        "messageId": "3A2AF44D591CC461454A",
+        "phone": "553187373923",
+        "fromMe": true,
+        "momment": 1752192500000,
+        "status": "RECEIVED",
+        "chatName": "Rodrigo Santos",
+        "senderPhoto": null,
+        "senderName": "Carlos Castro",
+        "photo": "https:\/\/pps.whatsapp.net\/v\/t61.24694-24\/488424949_1216256819895736_7687727721182670441_n.jpg?ccb=11-4&oh=01_Q5Aa2AHR5-GCzS9q-VX8PVFMwLUgPvLl9_NYrew4JU2Np54yyg&oe=687D5136&_nc_sid=5e03e0&_nc_cat=104",
+        "broadcast": false,
+        "participantLid": null,
+        "messageExpirationSeconds": 7776000,
+        "forwarded": false,
+        "type": "ReceivedCallback",
+        "fromApi": false,
+        "text": {
+            "message": "Boa noite"
+        }
+    }
+}
+---
+{
+    "timestamp": "2025-07-11 08:08:21",
+    "mensagem": "ℹ️ Mensagem recebida não é uma interação do tipo option list",
+    "dados": []
+}
+---
+{
+    "timestamp": "2025-07-11 08:08:40",
+    "mensagem": "📩 Webhook recebido",
+    "dados": {
+        "isStatusReply": false,
+        "chatLid": "199024573436005@lid",
+        "connectedPhone": "553195293737",
+        "waitingMessage": false,
+        "isEdit": false,
+        "isGroup": false,
+        "isNewsletter": false,
+        "instanceId": "3E3D01D0B8E320CC5E1BAE53A3A095E1",
+        "messageId": "3AA6D9E5B9278899A231",
+        "phone": "553187373923",
+        "fromMe": true,
+        "momment": 1752192519000,
+        "status": "RECEIVED",
+        "chatName": "Rodrigo Santos",
+        "senderPhoto": null,
+        "senderName": "Carlos Castro",
+        "photo": "https:\/\/pps.whatsapp.net\/v\/t61.24694-24\/488424949_1216256819895736_7687727721182670441_n.jpg?ccb=11-4&oh=01_Q5Aa2AHR5-GCzS9q-VX8PVFMwLUgPvLl9_NYrew4JU2Np54yyg&oe=687D5136&_nc_sid=5e03e0&_nc_cat=104",
+        "broadcast": false,
+        "participantLid": null,
+        "messageExpirationSeconds": 7776000,
+        "forwarded": false,
+        "type": "ReceivedCallback",
+        "fromApi": false,
+        "text": {
+            "message": "Marca alguma coisa pra esses últimos 2 Leads que você recebeu só pra eu ver uma coisa aqui no código"
+        }
+    }
+}
+---
+{
+    "timestamp": "2025-07-11 08:08:40",
+    "mensagem": "ℹ️ Mensagem recebida não é uma interação do tipo option list",
+    "dados": []
+}
+---
+{
+    "timestamp": "2025-07-11 08:09:04",
+    "mensagem": "📩 Webhook recebido",
+    "dados": {
+        "isStatusReply": false,
+        "chatLid": "199024573436005@lid",
+        "connectedPhone": "553195293737",
+        "waitingMessage": false,
+        "isEdit": false,
+        "isGroup": false,
+        "isNewsletter": false,
+        "instanceId": "3E3D01D0B8E320CC5E1BAE53A3A095E1",
+        "messageId": "C257B21764941773C727B6E1CEAE692F",
+        "phone": "553187373923",
+        "fromMe": false,
+        "momment": 1752192544000,
+        "status": "RECEIVED",
+        "chatName": "Rodrigo Santos",
+        "senderPhoto": null,
+        "senderName": "Rodrigo Santos",
+        "photo": "https:\/\/pps.whatsapp.net\/v\/t61.24694-24\/488424949_1216256819895736_7687727721182670441_n.jpg?ccb=11-4&oh=01_Q5Aa2AHR5-GCzS9q-VX8PVFMwLUgPvLl9_NYrew4JU2Np54yyg&oe=687D5136&_nc_sid=5e03e0&_nc_cat=104",
+        "broadcast": false,
+        "participantLid": null,
+        "messageExpirationSeconds": 7776000,
+        "forwarded": false,
+        "type": "ReceivedCallback",
+        "fromApi": false,
+        "text": {
+            "message": "Boa noite."
+        }
+    }
+}
+---
+{
+    "timestamp": "2025-07-11 08:09:04",
+    "mensagem": "ℹ️ Mensagem recebida não é uma interação do tipo option list",
+    "dados": []
+}
+---
+{
+    "timestamp": "2025-07-11 08:09:11",
+    "mensagem": "📩 Webhook recebido",
+    "dados": {
+        "isStatusReply": false,
+        "chatLid": "199024573436005@lid",
+        "connectedPhone": "553195293737",
+        "waitingMessage": false,
+        "isEdit": false,
+        "isGroup": false,
+        "isNewsletter": false,
+        "instanceId": "3E3D01D0B8E320CC5E1BAE53A3A095E1",
+        "messageId": "5E2069F44F00BC7C45734D48E4FE68BA",
+        "phone": "553187373923",
+        "fromMe": false,
+        "momment": 1752192551000,
+        "status": "RECEIVED",
+        "chatName": "Rodrigo Santos",
+        "senderPhoto": null,
+        "senderName": "Rodrigo Santos",
+        "photo": "https:\/\/pps.whatsapp.net\/v\/t61.24694-24\/488424949_1216256819895736_7687727721182670441_n.jpg?ccb=11-4&oh=01_Q5Aa2AHR5-GCzS9q-VX8PVFMwLUgPvLl9_NYrew4JU2Np54yyg&oe=687D5136&_nc_sid=5e03e0&_nc_cat=104",
+        "broadcast": false,
+        "participantLid": null,
+        "referenceMessageId": "3EB05B2EF52C0C23AE01BF",
+        "messageExpirationSeconds": 7776000,
+        "forwarded": false,
+        "type": "ReceivedCallback",
+        "fromApi": false,
+        "listResponseMessage": {
+            "message": "Não consegui contato",
+            "title": "Não consegui contato",
+            "selectedRowId": "nao-contatado"
+        }
+    }
+}
+---
+{
+    "timestamp": "2025-07-11 08:09:11",
+    "mensagem": "ℹ️ Mensagem recebida não é uma interação do tipo option list",
+    "dados": []
+}
+---
+{
+    "timestamp": "2025-07-11 08:09:34",
+    "mensagem": "📩 Webhook recebido",
+    "dados": {
+        "isStatusReply": false,
+        "chatLid": "199024573436005@lid",
+        "connectedPhone": "553195293737",
+        "waitingMessage": false,
+        "isEdit": false,
+        "isGroup": false,
+        "isNewsletter": false,
+        "instanceId": "3E3D01D0B8E320CC5E1BAE53A3A095E1",
+        "messageId": "9508F53EC2A1D2B797536ACA07BC584F",
+        "phone": "553187373923",
+        "fromMe": false,
+        "momment": 1752192574000,
+        "status": "RECEIVED",
+        "chatName": "Rodrigo Santos",
+        "senderPhoto": null,
+        "senderName": "Rodrigo Santos",
+        "photo": "https:\/\/pps.whatsapp.net\/v\/t61.24694-24\/488424949_1216256819895736_7687727721182670441_n.jpg?ccb=11-4&oh=01_Q5Aa2AHR5-GCzS9q-VX8PVFMwLUgPvLl9_NYrew4JU2Np54yyg&oe=687D5136&_nc_sid=5e03e0&_nc_cat=104",
+        "broadcast": false,
+        "participantLid": null,
+        "referenceMessageId": "3EB05EBAB049EEA15615CD",
+        "messageExpirationSeconds": 7776000,
+        "forwarded": false,
+        "type": "ReceivedCallback",
+        "fromApi": false,
+        "listResponseMessage": {
+            "message": "Não consegui contato",
+            "title": "Não consegui contato",
+            "selectedRowId": "nao-contatado"
+        }
+    }
+}
+---
+{
+    "timestamp": "2025-07-11 08:09:34",
+    "mensagem": "ℹ️ Mensagem recebida não é uma interação do tipo option list",
+    "dados": []
+}
+---
+{
+    "timestamp": "2025-07-11 08:11:22",
+    "mensagem": "📩 Webhook recebido",
+    "dados": {
+        "isStatusReply": false,
+        "chatLid": "199024573436005@lid",
+        "connectedPhone": "553195293737",
+        "waitingMessage": false,
+        "isEdit": false,
+        "isGroup": false,
+        "isNewsletter": false,
+        "instanceId": "3E3D01D0B8E320CC5E1BAE53A3A095E1",
+        "messageId": "D889624083CF39EA13005FBB7ABF804A",
+        "phone": "553187373923",
+        "fromMe": true,
+        "momment": 1752192682000,
+        "status": "RECEIVED",
+        "chatName": "Rodrigo Santos",
+        "senderPhoto": null,
+        "senderName": "Carlos Castro",
+        "photo": "https:\/\/pps.whatsapp.net\/v\/t61.24694-24\/488424949_1216256819895736_7687727721182670441_n.jpg?ccb=11-4&oh=01_Q5Aa2AHR5-GCzS9q-VX8PVFMwLUgPvLl9_NYrew4JU2Np54yyg&oe=687D5136&_nc_sid=5e03e0&_nc_cat=104",
+        "broadcast": false,
+        "participantLid": null,
+        "messageExpirationSeconds": 7776000,
+        "forwarded": false,
+        "type": "ReceivedCallback",
+        "fromApi": false,
+        "text": {
+            "message": "Valeu"
+        }
+    }
+}
+---
+{
+    "timestamp": "2025-07-11 08:11:22",
+    "mensagem": "ℹ️ Mensagem recebida não é uma interação do tipo option list",
+    "dados": []
+}
+---
+{
+    "timestamp": "2025-07-11 08:12:00",
+    "mensagem": "📩 Webhook recebido",
+    "dados": {
+        "isStatusReply": false,
+        "chatLid": "199024573436005@lid",
+        "connectedPhone": "553195293737",
+        "waitingMessage": false,
+        "isEdit": false,
+        "isGroup": false,
+        "isNewsletter": false,
+        "instanceId": "3E3D01D0B8E320CC5E1BAE53A3A095E1",
+        "messageId": "1046EA7E5600F94AB39C93DCF2F73F19",
+        "phone": "553187373923",
+        "fromMe": false,
+        "momment": 1752192720000,
+        "status": "RECEIVED",
+        "chatName": "Rodrigo Santos",
+        "senderPhoto": null,
+        "senderName": "Rodrigo Santos",
+        "photo": "https:\/\/pps.whatsapp.net\/v\/t61.24694-24\/488424949_1216256819895736_7687727721182670441_n.jpg?ccb=11-4&oh=01_Q5Aa2AHR5-GCzS9q-VX8PVFMwLUgPvLl9_NYrew4JU2Np54yyg&oe=687D5136&_nc_sid=5e03e0&_nc_cat=104",
+        "broadcast": false,
+        "participantLid": null,
+        "messageExpirationSeconds": 7776000,
+        "forwarded": false,
+        "type": "ReceivedCallback",
+        "fromApi": false,
+        "text": {
+            "message": "Tmj"
+        }
+    }
+}
+---
+{
+    "timestamp": "2025-07-11 08:12:00",
+    "mensagem": "ℹ️ Mensagem recebida não é uma interação do tipo option list",
+    "dados": []
+}
+---
+{
+    "timestamp": "2025-07-11 08:17:02",
+    "mensagem": "📩 Webhook recebido",
+    "dados": {
+        "isStatusReply": false,
+        "chatLid": "212283204608154@lid",
+        "connectedPhone": "553195293737",
+        "waitingMessage": false,
+        "isEdit": false,
+        "isGroup": false,
+        "isNewsletter": false,
+        "instanceId": "3E3D01D0B8E320CC5E1BAE53A3A095E1",
+        "messageId": "3A1A18D5FFB35278CCBF",
+        "phone": "553189432440",
+        "fromMe": false,
+        "momment": 1752193021000,
+        "status": "RECEIVED",
+        "chatName": "Inez Eva",
+        "senderPhoto": null,
+        "senderName": "Inêz Eva",
+        "photo": "https:\/\/pps.whatsapp.net\/v\/t61.24694-24\/322307554_1254067798529331_4294597342560330887_n.jpg?ccb=11-4&oh=01_Q5Aa2AGG6yj3XJUkwHJ2Pn5g2xVlyFQn_nPlNcFGMj_JDCVLPw&oe=687D4E6F&_nc_sid=5e03e0&_nc_cat=105",
+        "broadcast": false,
+        "participantLid": null,
+        "referenceMessageId": "3EB01AFF6751310DD9C70B",
+        "messageExpirationSeconds": 0,
+        "forwarded": false,
+        "type": "ReceivedCallback",
+        "fromApi": false,
+        "listResponseMessage": {
+            "message": "Contato por Telefone",
+            "title": "Contato por Telefone",
+            "selectedRowId": "telefone"
+        }
+    }
+}
+---
+{
+    "timestamp": "2025-07-11 08:17:02",
+    "mensagem": "ℹ️ Mensagem recebida não é uma interação do tipo option list",
+    "dados": []
+}
+---
+{
+    "timestamp": "2025-07-11 08:18:33",
+    "mensagem": "📩 Webhook recebido",
+    "dados": {
+        "isStatusReply": false,
+        "chatLid": null,
+        "connectedPhone": "553195293737",
+        "waitingMessage": false,
+        "isEdit": false,
+        "isGroup": true,
+        "isNewsletter": false,
+        "instanceId": "3E3D01D0B8E320CC5E1BAE53A3A095E1",
+        "messageId": "3AE1B51C9DF19BF6926B",
+        "phone": "120363402938472796-group",
+        "fromMe": false,
+        "momment": 1752193112002,
+        "status": "RECEIVED",
+        "chatName": "Grãos de areia - vôlei com propósito- Sábado  🏐🩸✝️",
+        "senderPhoto": "https:\/\/pps.whatsapp.net\/v\/t61.24694-24\/473402143_555833400772180_1162510236187292371_n.jpg?ccb=11-4&oh=01_Q5Aa2AFUky5FrGcAVGo8Ou9lFOdt8W5B3H0BP8lrAao6bHYa4g&oe=687D7B12&_nc_sid=5e03e0&_nc_cat=102",
+        "senderName": "André Brandão",
+        "photo": "https:\/\/pps.whatsapp.net\/v\/t61.24694-24\/473399350_619256740709572_7440530828567644261_n.jpg?ccb=11-4&oh=01_Q5Aa2AGlHgAZv84C89bKDNoAHRrYIU3vmauVj554vNLR1VYBgg&oe=687D844C&_nc_sid=5e03e0&_nc_cat=110",
+        "broadcast": false,
+        "participantPhone": "553198115103",
+        "participantLid": "60035254239430@lid",
+        "forwarded": false,
+        "type": "ReceivedCallback",
+        "fromApi": false,
+        "text": {
+            "message": "LISTA: dia 12.07.2025 (17hs -20:00 hrs):\npix 015.377.276-05 Ana Cecília Lusardo de Almeida Zenóbio\nR$ 13,34\n\n0 - Jesus 🩸✝\n1 - Titila\n2 - Paulinha\n3 - Thais \n4 - Henrique \n5 - Lorna \n6 - Yasmin \n7 - Ana Caroline\n8 - Maraisa\n9 - Lucia \n10 -Esdras \n11 -Edilaine \n12 -Viviane \n13 -Samuel\n14 - Mateus Alba \n15 - Natiele\n16 - Salomão \n17 - Laís \n18 - Wendell\n19 - Bárbara Esteves\n20 - Brandão \n21 -\n22 -\n23 -\n24 -\n25 -\n26 -\n27 -\n28 -\n29 -\n30 -\n31- \n32 -\n33- \n34- \n35- \n36- \n37- \n38- \n39 - \n40 - \n41 - \n42 - \n43 - \n44 - \n45 - \n46 - \n47 - \n48 - \n49 -\n50 -\n51 - \n52 -\n53 -\n54 -\n55 -\n56 -\n57 -\n58 - \n59 - \n60 -\n\nLISTA RESERVA:\n\n1 Isaac (Lucia)\n2 Tayná (Lucia)\n3 Leonardo ( Edilaine)\n4 Sarah (Samuel)"
+        }
+    }
+}
+---
+{
+    "timestamp": "2025-07-11 08:18:33",
+    "mensagem": "ℹ️ Mensagem recebida não é uma interação do tipo option list",
+    "dados": []
+}

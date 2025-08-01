@@ -1,0 +1,650 @@
+[28-07-25 23:20:34] 📥 Lead recebido: {
+  "lead_id": "1844528912760229",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-26T19:26:10.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "KAZAZEN",
+  "telefone": "(31) 97525-5730",
+  "email": "delanecristinamartins@gmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  ...
+[28-07-25 23:21:33] 📥 Lead recebido: {
+  "lead_id": "769985662156044",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-26T20:59:26.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Douglas",
+  "telefone": "+5531994960286",
+  "email": "dougbdi@hotmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome"...
+[28-07-25 23:54:30] 📥 Lead recebido: {
+  "lead_id": "1009473504596409",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-26T21:06:40.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Ingrid Alves",
+  "telefone": "+5533987190096",
+  "email": "ingridbarros92@gmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "BH 25 -55 Direcionado",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[28-07-25 23:54:30] ✅ Lead #346 gravado no banco | Empresa: [2] 
+[28-07-25 23:54:30] 📨 Lead #346 enviado com sucesso via WhatsApp | Empresa: [2] 
+[29-07-25 00:11:41] 📥 Lead recebido: {
+  "lead_id": "1212614347300908",
+  "form_id": "1299695773996064",
+  "data_criacao": "2025-07-29T03:11:37.000Z",
+  "pagina_id": "108038728224299",
+  "nome": "Marcelo Couto Gomes",
+  "telefone": "+5531991019074",
+  "email": "marcelocsg@yahoo.com.br",
+  "adset_nome": "Investidores Alphaville",
+  "anuncio_nome": "[AD] (VIDEO) -  HydePark CIA ADVANTEGE",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Cadastros",
+  "conjunto_id": "120224575143970308",
+"plataforma": "ig"
+}
+[29-07-25 00:11:41] ✅ Lead #347 gravado no banco | Empresa: [2] Louback Imóveis
+[29-07-25 00:11:41] 📨 Lead #347 enviado com sucesso via WhatsApp | Empresa: [2] Louback Imóveis
+[29-07-25 00:15:43] 📥 Lead recebido: {
+  "lead_id": "2175853449504829",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-26T21:17:31.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Dave Brisco",
+  "telefone": "+5531991006008",
+  "email": "dave2242@gmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "BH 25 -55 Direcionado",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[29-07-25 00:15:43] ✅ Lead #348 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[29-07-25 00:15:43] 📨 Lead #348 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 00:25:09] 📥 Lead recebido: {
+  "lead_id": "2001400977327869",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-27T10:59:42.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Vania Sá",
+  "telefone": "31985380007",
+  "email": "ainavsa@gmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "BH 25 -55 Direcionado",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[29-07-25 00:25:09] ✅ Lead #349 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[29-07-25 00:25:09] 📨 Lead #349 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 00:47:36] 📥 Lead recebido: {
+  "lead_id": "1505933797242800",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-27T18:01:31.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Ana Paula Jácome",
+  "telefone": "+5531993726459",
+  "email": "anapaulagjacome@hotmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[29-07-25 00:47:36] ✅ Lead #350 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[29-07-25 00:47:36] 📨 Lead #350 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 01:05:40] 📥 Lead recebido: {
+  "lead_id": "10027971767332102",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-28T01:09:26.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Debora Xavier",
+  "telefone": "+553185659851",
+  "email": "deboraaparecidaxavier@gmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "fb",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "fb"
+}
+[29-07-25 01:05:40] ✅ Lead #351 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[29-07-25 01:05:40] 📨 Lead #351 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 01:05:40] 📥 Lead recebido: {
+  "lead_id": "4062858060629965",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-28T10:56:42.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Elísa Cámpos | Advogada",
+  "telefone": "+5531994770864",
+  "email": "elisavcb@hotmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[29-07-25 01:05:40] ✅ Lead #352 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[29-07-25 01:05:40] 📥 Lead recebido: {
+  "lead_id": "1394845231609340",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-28T09:34:59.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "ANE  ViviANE",
+  "telefone": "+5531999133797",
+  "email": "vivyprincessa@hotmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[29-07-25 01:05:40] ✅ Lead #353 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[29-07-25 01:05:40] 📨 Lead #352 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 01:05:40] 📥 Lead recebido: {
+  "lead_id": "1343998597141285",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-28T23:32:10.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Alessandra Ribeiro",
+  "telefone": "+5531999107347",
+  "email": "maizealessandra23@icloud.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[29-07-25 01:05:40] ✅ Lead #354 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[29-07-25 01:05:40] 📥 Lead recebido: {
+  "lead_id": "1761625704492540",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-27T21:43:19.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Rayanne Florência",
+  "telefone": "31991287166",
+  "email": "rayanneflorencia@icloud.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[29-07-25 01:05:40] ✅ Lead #355 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[29-07-25 01:05:40] 📨 Lead #353 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 01:05:40] 📨 Lead #355 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 01:05:40] 📨 Lead #354 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 01:05:40] 📥 Lead recebido: {
+  "lead_id": "696395533400831",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-27T21:58:22.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Clarissa Freitas",
+  "telefone": "+551170664023",
+  "email": "contatofoxmedia@gmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[29-07-25 01:05:40] ✅ Lead #356 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[29-07-25 01:05:40] 📥 Lead recebido: {
+  "lead_id": "1089799155871774",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-28T23:28:32.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Juber Cafiero",
+  "telefone": "+5532984175126",
+  "email": "cafierojuber@gmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[29-07-25 01:05:40] ✅ Lead #357 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[29-07-25 01:05:40] 📨 Lead #356 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 01:05:40] 📨 Lead #357 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 01:05:41] 📥 Lead recebido: {
+  "lead_id": "2590050518038269",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-28T21:36:46.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Cíntia Tostes | Coach",
+  "telefone": "+5531987672040",
+  "email": "cintiatostes@yahoo.com.br",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[29-07-25 01:05:41] ✅ Lead #358 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[29-07-25 01:05:41] 📨 Lead #358 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 12:39:12] 📥 Lead recebido: {
+  "lead_id": "643676801472552",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-29T15:39:08.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Poli moreira",
+  "telefone": "+5531995817800",
+  "email": "pmoreiradearaujo@yahoo.com.br",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[29-07-25 12:39:12] ✅ Lead #359 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[29-07-25 12:39:12] 📨 Lead #359 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 14:13:57] 📥 Lead recebido: {
+  "lead_id": "2221451998318745",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-29T17:13:52.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Rafael",
+  "telefone": "+5531983966437",
+  "email": "rafaelsouzaa26@hotmail.com.br",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[29-07-25 14:13:57] ✅ Lead #360 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[29-07-25 14:13:58] 📨 Lead #360 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 16:18:25] 📥 Lead recebido: {
+  "lead_id": "1813238509568847",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-29T19:18:22.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Cynara Martins",
+  "telefone": "+5531971508408",
+  "email": "cynarapm@gmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[29-07-25 16:18:25] ✅ Lead #361 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[29-07-25 16:18:25] 📨 Lead #361 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[29-07-25 18:32:36] 📥 Lead recebido: {
+  "lead_id": "24118345771165580",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-29T21:32:32.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Livia",
+  "telefone": "+5531983050589",
+  "email": "lm0390063@gmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[29-07-25 18:32:36] ✅ Lead #362 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[29-07-25 18:32:37] 📨 Lead #362 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[30-07-25 02:04:20] 📥 Lead recebido: {
+  "lead_id": "672706622454195",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-30T05:04:16.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Fran Paula",
+  "telefone": "+5531973433503",
+  "email": "fran@terra.com.br",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[30-07-25 02:04:20] ✅ Lead #363 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[30-07-25 02:04:20] 📨 Lead #363 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[30-07-25 07:20:42] 📥 Lead recebido: {
+  "lead_id": "1107462591294266",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-30T10:20:38.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Adriana Teixeira de freitas",
+  "telefone": "(31) 9929-5157",
+  "email": "tofadriana71@gmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[30-07-25 07:20:42] ✅ Lead #364 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[30-07-25 07:20:43] 📨 Lead #364 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[30-07-25 12:39:15] 📥 Lead recebido: {
+  "lead_id": "1691850074804333",
+  "form_id": "1299695773996064",
+  "data_criacao": "2025-07-30T15:39:11.000Z",
+  "pagina_id": "108038728224299",
+  "nome": "Marcelo Jr. Melo",
+  "telefone": "+5531995611473",
+  "email": "marcelojuniorcl2012@gmail.com",
+  "adset_nome": "Investidores Alphaville",
+  "anuncio_nome": "[AD] (VIDEO) -  HydePark CIA ADVANTEGE",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Cadastros",
+  "conjunto_id": "120224575143970308",
+"plataforma": "ig"
+}
+[30-07-25 12:39:15] ✅ Lead #365 gravado no banco | Empresa: [2] Louback Imóveis
+[30-07-25 12:39:16] 📨 Lead #365 enviado com sucesso via WhatsApp | Empresa: [2] Louback Imóveis 
+[30-07-25 14:57:35] 📥 Lead recebido: {
+  "lead_id": "1345528043641458",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-30T17:57:28.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Elias Junior",
+  "telefone": "+5531985417941",
+  "email": "jkimpressoes@gmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "fb",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "fb"
+}
+[30-07-25 14:57:35] ✅ Lead #366 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[30-07-25 14:57:35] 📨 Lead #366 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[30-07-25 16:37:24] 📥 Lead recebido: {
+  "lead_id": "646637084476191",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-30T19:37:18.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Débora Alves",
+  "telefone": "+5531991024709",
+  "email": "debolinha2004@yahoo.com.br",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[30-07-25 16:37:24] ✅ Lead #367 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[30-07-25 16:37:24] 📨 Lead #367 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[30-07-25 20:02:26] 📥 Lead recebido: {
+  "lead_id": "1408610680434991",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-30T23:02:21.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Augusto Ribeiro",
+  "telefone": "+5531992220568",
+  "email": "augustoribeiror@gmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[30-07-25 20:02:26] ✅ Lead #368 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[30-07-25 20:02:26] 📨 Lead #368 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[30-07-25 23:45:21] 📥 Lead recebido: {
+  "lead_id": "1122117819765444",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-31T02:45:16.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "𝕲𝖆𝖇𝖗𝖎𝖊𝖑",
+  "telefone": "+5531986255613",
+  "email": "dolabela_g@hotmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[30-07-25 23:45:21] ✅ Lead #369 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[30-07-25 23:45:21] 📨 Lead #369 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[31-07-25 04:50:28] 📥 Lead recebido: {
+  "lead_id": "1224257386121084",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-31T07:50:23.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Andre lobato",
+  "telefone": "+5531999325303",
+  "email": "andrelobato7@gmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[31-07-25 04:50:28] ✅ Lead #370 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[31-07-25 04:50:28] 📨 Lead #370 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[31-07-25 05:58:13] 📥 Lead recebido: {
+  "lead_id": "751245323948485",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-31T08:58:08.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Arthur Gaffuri",
+  "telefone": "+5531972621767",
+  "email": "arthurgaffuriart@gmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[31-07-25 05:58:13] ✅ Lead #371 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[31-07-25 05:58:13] 📨 Lead #371 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[31-07-25 07:18:05] 📥 Lead recebido: {
+  "lead_id": "1669124897332408",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-31T10:18:02.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Fabiana Rocha de Castro",
+  "telefone": "+5534991856226",
+  "email": "fabianarochacastro.adv@gmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[31-07-25 07:18:05] ✅ Lead #372 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[31-07-25 07:18:06] 📨 Lead #372 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[31-07-25 10:43:38] 📥 Lead recebido: {
+  "lead_id": "733508842634147",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-31T13:43:33.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "João Felipe",
+  "telefone": "+5531998922932",
+  "email": "joaofelipealveserosa@outlook.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[31-07-25 10:43:38] ✅ Lead #373 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[31-07-25 10:43:38] 📨 Lead #373 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[31-07-25 11:21:49] 📥 Lead recebido: {
+  "lead_id": "653367144430348",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-31T14:21:43.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Isabelle Narciso | Marketing Digital",
+  "telefone": "+5531993001832",
+  "email": "isabelle.lima.araujo@gmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[31-07-25 11:21:49] ✅ Lead #374 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[31-07-25 11:21:50] 📨 Lead #374 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[31-07-25 12:11:22] 📥 Lead recebido: {
+  "lead_id": "1291352649174270",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-31T15:11:16.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "André Gonçalves",
+  "telefone": "+5537999186786",
+  "email": "andregduarte@outlook.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[31-07-25 12:11:22] ✅ Lead #375 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[31-07-25 12:11:22] 📨 Lead #375 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[31-07-25 15:59:33] 📥 Lead recebido: {
+  "lead_id": "1474078187374680",
+  "form_id": "1299695773996064",
+  "data_criacao": "2025-07-31T18:59:27.000Z",
+  "pagina_id": "108038728224299",
+  "nome": "Paulo César Rodrigues",
+  "telefone": "+5531991972567",
+  "email": "paulocesar_rf@hotmail.com",
+  "adset_nome": "Investidores Alphaville",
+  "anuncio_nome": "[AD] (VIDEO) -  HydePark CIA ADVANTEGE",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Cadastros",
+  "conjunto_id": "120224575143970308",
+"plataforma": "ig"
+}
+[31-07-25 15:59:33] ✅ Lead #376 gravado no banco | Empresa: [2] Louback Imóveis
+[31-07-25 15:59:33] 📨 Lead #376 enviado com sucesso via WhatsApp | Empresa: [2] Louback Imóveis 
+[31-07-25 18:53:31] 📥 Lead recebido: {
+  "lead_id": "1081741980172843",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-07-31T21:53:25.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Ana Cristina",
+  "telefone": "+553194933379",
+  "email": "anacristinacostasila90@gmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[31-07-25 18:53:31] ✅ Lead #377 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[31-07-25 18:53:32] 📨 Lead #377 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
+[31-07-25 20:56:04] 📥 Lead recebido: {
+  "lead_id": "24603929505878140",
+  "form_id": "1299695773996064",
+  "data_criacao": "2025-07-31T23:56:00.000Z",
+  "pagina_id": "108038728224299",
+  "nome": "Sergio Melo",
+  "telefone": "+5531996062155",
+  "email": "srmelo2012@gmail.com",
+  "adset_nome": "Vetor Norte 18 - 45",
+  "anuncio_nome": "[AD] (IMG) - Chicago Varandão 5mil",
+  "plataforma": "fb",
+  "veiculo": "",
+  "campanha_nome": "Cadastros",
+  "conjunto_id": "120229161433600308",
+"plataforma": "fb"
+}
+[31-07-25 20:56:04] ✅ Lead #378 gravado no banco | Empresa: [2] Louback Imóveis
+[31-07-25 20:56:04] 📨 Lead #378 enviado com sucesso via WhatsApp | Empresa: [2] Louback Imóveis 
+[31-07-25 21:39:28] 📥 Lead recebido: {
+  "lead_id": "1411372986835581",
+  "form_id": "1299695773996064",
+  "data_criacao": "2025-08-01T00:39:24.000Z",
+  "pagina_id": "108038728224299",
+  "nome": "Tacyanna Bellezia",
+  "telefone": "+5531997014935",
+  "email": "tacybellezia@hotmail.com",
+  "adset_nome": "Vetor Norte 18 - 45",
+  "anuncio_nome": "[AD] (IMG) - Chicago Varandão 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Cadastros",
+  "conjunto_id": "120229161433600308",
+"plataforma": "ig"
+}
+[31-07-25 21:39:28] ✅ Lead #379 gravado no banco | Empresa: [2] Louback Imóveis
+[31-07-25 21:39:29] 📨 Lead #379 enviado com sucesso via WhatsApp | Empresa: [2] Louback Imóveis 
+[31-07-25 22:30:57] 📥 Lead recebido: {
+  "lead_id": "1900725240771089",
+  "form_id": "9583224931776685",
+  "data_criacao": "2025-08-01T01:30:52.000Z",
+  "pagina_id": "412858262566964",
+  "nome": "Washington Tranm",
+  "telefone": "31984595906",
+  "email": "wash.multimarcas@hotmail.com",
+  "adset_nome": "BH 25 -55 Direcionado",
+  "anuncio_nome": "[AD] VIDEO Decorados 5mil",
+  "plataforma": "ig",
+  "veiculo": "",
+  "campanha_nome": "Leads",
+  "conjunto_id": "120228338957820548",
+"plataforma": "ig"
+}
+[31-07-25 22:30:57] ✅ Lead #380 gravado no banco | Empresa: [4] G Castro Consultoria Imobiliaria LTDA
+[31-07-25 22:30:57] 📨 Lead #380 enviado com sucesso via WhatsApp | Empresa: [4] G Castro Consultoria Imobiliaria LTDA 
